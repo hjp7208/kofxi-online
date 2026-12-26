@@ -598,7 +598,7 @@ internal static partial class InstallPlay
 internal static partial class InstallPlay
 {
     const long QrBytes=2540208128L;
-    const string KitHash="ef787d3250d210924db382a360b23c61379f4563527566badeeec848fbaeaa4e";
+    const string KitHash="5772df6529888c9f10f6d37f4a36d7b68c89c7cef2686ff68caee0e42602ee98";
     const string PatchHash="38ef2510e6a5001f59770bfac67cef97a4deb2c67c47253d1223862d9549a97d";
     const string ElfHash="be4fe2d704e9503f66dcffafbac8a482fc3247ad1d565dac480c00a14b6e0c51";
     static string QMsg(params string[] rows){

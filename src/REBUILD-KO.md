@@ -1,3 +1,183 @@
+# REBUILD-KO.md · v0.6.0-beta.1 · Windows x64 (JP)
+
+[English](#en) · [日本語](#ja) · [简体中文](#zh-cn) · [한국어](#ko)
+
+<a name="en"></a>
+
+## English
+
+This guide covers the published pre-release. Names ending in `-KO` are retained for compatibility. Earlier labels and review notes record history. Original license texts and third-party notices govern their respective components.
+
+Extract Source-Launcher.zip, Source-Core.zip and Source-Deps.zip together in a new short writable directory. Use the release ZIP’s Play/payload as read-only input. GitHub’s automatic source archive alone omits core and dependency inputs. Developer tools are listed below. Run builds serially. Keep PDBs, response files, objects, temporary files, logs and personal paths local. Review any hash mismatch before continuing. Rebuilding does not guarantee bit identity or online compatibility.
+
+Windows x64 · Windows PowerShell · VS 2022 Build Tools · MSVC 14.44.35207 x64 · Windows SDK 10.0.26100.0 · Node.js 26 · Git for Windows · patch · tar · Ninja · CMake · Python 3.10+ · NASM
+
+Use the serial sequence below. ROOT is a new short directory directly under a drive root, TOOLS is an absolute path without spaces containing ninja/ninja.exe, cmake/bin/cmake.exe and python/python.exe. Replace b123 with the new build directory. Only if stage 11 was interrupted in that same tree use resume11.cmd ROOT TOOLS and continue sdk.ps1 with -First 12. Do not run recovery on a successful build.
+
+~~~powershell
+.\sdk.ps1 -NewRoot ROOT -Tools TOOLS
+node rights/restore-sdk.cjs core ROOT/deps-inputs --restore
+node proof.cjs
+.\fresh-core.cmd
+node proof.cjs b123
+.\seven.cmd ROOT/deps-inputs seven TOOLS/ninja/ninja.exe
+.\blend.cmd LLVM_MINGW_CLANG_EXE
+~~~
+
+Prefer the seven relinked outputs. Select remaining middleware from ROOT/deps/bin and ROOT/deps/plugins by COMPONENTS.tsv. Check ABI, provenance and function before changing affected external and files entries in a private launcher/base.json copy. Never replace all pins blindly. VC26W corrected UTF-16 allocation in VCRuntimeChecker.cpp, recompiling 404.obj and reusing 813 objects, 24 libraries and one resource. See delta-vc26w.json. Earlier proof-vc26 and fixture2.ps1 are excluded. This packaging revision changes no native output.
+
+For the stock kit use Assembly/BUILD-KO.md in Build-Notices.zip. For an independently reviewed core use the commands below from launcher. Set INPUT_PAYLOAD to the extracted Play/payload, NEW_CORE to your executable, REVIEWED_SHA256 to its verified digest and NEW_OUTPUT to a nonexistent folder. Keep the original kit together with Play/Setup.exe and Play/payload in a fresh private copy. Include Play/QR-P086 and CRT-TERMS.txt. Use the verified Engine and runtime inputs. Do not disable catalog, GUI or QR checks.
+
+~~~powershell
+node assemble.cjs INPUT_PAYLOAD NEW_OUTPUT NEW_CORE REVIEWED_SHA256 INPUT_PAYLOAD/Engine VC_REDIST_X64_MICROSOFT.VC143.CRT
+node verify-input.cjs NEW_OUTPUT REVIEWED_SHA256
+powershell.exe -NoProfile -ExecutionPolicy RemoteSigned -File compile.ps1 NEW_OUTPUT
+~~~
+
+For this distribution the project selected LGPL 3 under permitted later-version options for SoundTouch 2.3.3 and eligible GCC 13.2.0 libiberty inputs only. This does not convert them to ordinary GPL or remove earlier grants, exceptions or copyrights. See rights/inputs-v3.tsv, core/recipe.json and core/inputs.json. The three free source archives provide the library and application materials for rebuilding and relinking under GPL 3 §6 and LGPL 3 §4(d)(0). Personal modification and reverse engineering for debugging such modifications are permitted. Read KXI-NOTICES.txt or View all notices.
+
+[QR-P086.zip](https://github.com/hjp7208/kofxi-online/releases/download/v0.6.0-beta.1/QR-P086.zip) · [CRT-TERMS.txt](https://github.com/hjp7208/kofxi-online/releases/download/v0.6.0-beta.1/CRT-TERMS.txt) · [SHA256SUMS.txt](https://github.com/hjp7208/kofxi-online/releases/download/v0.6.0-beta.1/SHA256SUMS.txt)
+
+- QR-P086/SHA256SUMS.txt SHA-256 5772df6529888c9f10f6d37f4a36d7b68c89c7cef2686ff68caee0e42602ee98
+- Play/Setup.exe SHA-256 7e25749334454c4bcaf35d61096d14a61795e64ddaaf9bf000037e2e50ebad65
+- Engine/node.exe (26.13.0 x64) SHA-256 14319838b3f355e0398c13569a90270bce4fc68f25189f58c59b03dadae0e6d5
+- pcsx2-qt.exe SHA-256 dc7353a3598d0fa9202d80ea702ad88e231398f2698ea4ff54212b28f36191fa
+
+Historical record in the original language. Earlier filenames, release status, package counts, hashes and proposed policies apply to those revisions only.
+
+<a name="ja"></a>
+
+## 日本語
+
+公開中のプレリリースの手引きです。互換性のためファイル名の `-KO` を残しています。旧版名や審査記録は当時のものです。各構成要素には元のライセンス本文と第三者の告知が適用されます。
+
+新しい短い書き込み可能なパスに Source-Launcher.zip、Source-Core.zip、Source-Deps.zip を一緒に展開します。配布 ZIP の Play/payload は読み取り専用入力です。GitHub 自動生成ソースだけではコアと依存入力が不足します。下記の開発ツールで直列にビルドし、PDB、応答ファイル、オブジェクト、一時ファイル、ログ、個人パスは配布しません。ハッシュ不一致は確認してから進めます。ビット一致とオンライン互換性は保証されません。
+
+Windows x64 · Windows PowerShell · VS 2022 Build Tools · MSVC 14.44.35207 x64 · Windows SDK 10.0.26100.0 · Node.js 26 · Git for Windows · patch · tar · Ninja · CMake · Python 3.10+ · NASM
+
+下記を順番に実行します。ROOT はドライブ直下の新規短縮パス、TOOLS は ninja/ninja.exe、cmake/bin/cmake.exe、python/python.exe を含む空白なし絶対パスです。b123 を生成先に置き換えます。同じツリーの第11段階が中断した場合のみ resume11.cmd ROOT TOOLS の後 sdk.ps1 を -First 12 で続けます。成功時は再開処理を行いません。
+
+~~~powershell
+.\sdk.ps1 -NewRoot ROOT -Tools TOOLS
+node rights/restore-sdk.cjs core ROOT/deps-inputs --restore
+node proof.cjs
+.\fresh-core.cmd
+node proof.cjs b123
+.\seven.cmd ROOT/deps-inputs seven TOOLS/ninja/ninja.exe
+.\blend.cmd LLVM_MINGW_CLANG_EXE
+~~~
+
+再リンクした7出力を優先し、残りは COMPONENTS.tsv に従い ROOT/deps/bin と ROOT/deps/plugins から選びます。ABI、由来、機能を確認後に個人用 launcher/base.json の該当 external と files だけを更新します。ピンの一括置換は禁止です。VC26W では VCRuntimeChecker.cpp の UTF-16 確保を修正し、404.obj のみ再コンパイル、813オブジェクト、24ライブラリ、1リソースを再利用しました。delta-vc26w.json を参照してください。旧 proof-vc26 と fixture2.ps1 は含みません。今回ネイティブ出力は不変です。
+
+標準構成は Build-Notices.zip の Assembly/BUILD-KO.md に従います。確認した別コアには launcher から下記を実行します。INPUT_PAYLOAD は展開した Play/payload、NEW_CORE は実行ファイル、REVIEWED_SHA256 は確認済みハッシュ、NEW_OUTPUT は未作成フォルダーです。新しい個人用コピーに Play/Setup.exe、Play/payload、Play/QR-P086、CRT-TERMS.txt を揃えます。確認済み Engine と runtime を使用し、一覧、GUI、QR の検査を無効化しないでください。
+
+~~~powershell
+node assemble.cjs INPUT_PAYLOAD NEW_OUTPUT NEW_CORE REVIEWED_SHA256 INPUT_PAYLOAD/Engine VC_REDIST_X64_MICROSOFT.VC143.CRT
+node verify-input.cjs NEW_OUTPUT REVIEWED_SHA256
+powershell.exe -NoProfile -ExecutionPolicy RemoteSigned -File compile.ps1 NEW_OUTPUT
+~~~
+
+今回の配布では後続版を選べる SoundTouch 2.3.3 と対象 GCC 13.2.0 libiberty 入力だけに LGPL 3 を選択しました。通常 GPL への変更や旧許諾、例外、著作権の削除ではありません。rights/inputs-v3.tsv、core/recipe.json、core/inputs.json を参照してください。GPL 3 第6条と LGPL 3 第4条(d)(0) に沿い、無料のソース3点にライブラリとアプリの再構築・再リンク資料を用意しています。個人用改変とそのデバッグのためのリバースエンジニアリングを認めます。KXI-NOTICES.txt または View all notices を参照してください。
+
+[QR-P086.zip](https://github.com/hjp7208/kofxi-online/releases/download/v0.6.0-beta.1/QR-P086.zip) · [CRT-TERMS.txt](https://github.com/hjp7208/kofxi-online/releases/download/v0.6.0-beta.1/CRT-TERMS.txt) · [SHA256SUMS.txt](https://github.com/hjp7208/kofxi-online/releases/download/v0.6.0-beta.1/SHA256SUMS.txt)
+
+- QR-P086/SHA256SUMS.txt SHA-256 5772df6529888c9f10f6d37f4a36d7b68c89c7cef2686ff68caee0e42602ee98
+- Play/Setup.exe SHA-256 7e25749334454c4bcaf35d61096d14a61795e64ddaaf9bf000037e2e50ebad65
+- Engine/node.exe (26.13.0 x64) SHA-256 14319838b3f355e0398c13569a90270bce4fc68f25189f58c59b03dadae0e6d5
+- pcsx2-qt.exe SHA-256 dc7353a3598d0fa9202d80ea702ad88e231398f2698ea4ff54212b28f36191fa
+
+以下は原語の履歴です。以前のファイル名、公開状況、構成数、ハッシュ、方針案は当時の版に限ります。
+
+<a name="zh-cn"></a>
+
+## 简体中文
+
+本文适用于已发布的预发行版。为兼容原有路径，保留文件名中的 `-KO`。旧版本名称和审核记录反映当时的情况。各组件以原始许可条款和第三方声明为准。
+
+将 Source-Launcher.zip、Source-Core.zip、Source-Deps.zip 一起解压到新的可写短路径。只读使用发布安装包中的 Play/payload。GitHub 自动源码包不含全部核心和依赖输入。用以下开发工具串行构建。PDB、响应文件、对象、临时文件、日志和个人路径只留本地。哈希不符时先查明原因。重新构建不能保证逐位一致或联机兼容。
+
+Windows x64 · Windows PowerShell · VS 2022 Build Tools · MSVC 14.44.35207 x64 · Windows SDK 10.0.26100.0 · Node.js 26 · Git for Windows · patch · tar · Ninja · CMake · Python 3.10+ · NASM
+
+按以下顺序串行执行。ROOT 是盘符根目录下的新短路径，TOOLS 是包含 ninja/ninja.exe、cmake/bin/cmake.exe、python/python.exe 的无空格绝对路径。用新生成的目录替换 b123。仅在同一树的第 11 阶段中断时使用 resume11.cmd ROOT TOOLS，然后以 -First 12 继续 sdk.ps1。成功时不执行恢复。
+
+~~~powershell
+.\sdk.ps1 -NewRoot ROOT -Tools TOOLS
+node rights/restore-sdk.cjs core ROOT/deps-inputs --restore
+node proof.cjs
+.\fresh-core.cmd
+node proof.cjs b123
+.\seven.cmd ROOT/deps-inputs seven TOOLS/ninja/ninja.exe
+.\blend.cmd LLVM_MINGW_CLANG_EXE
+~~~
+
+优先使用七个重链接输出，其余按 COMPONENTS.tsv 从 ROOT/deps/bin 和 ROOT/deps/plugins 选择。检查 ABI、来源及功能后仅修改私人副本 launcher/base.json 对应的 external 和 files，切勿批量替换固定值。VC26W 修正 VCRuntimeChecker.cpp 的 UTF-16 分配，仅重编译 404.obj，复用 813 个对象、24 个库和 1 个资源。见 delta-vc26w.json。未附旧 proof-vc26 或 fixture2.ps1。本次打包未改变原生程序。
+
+标准组装见 Build-Notices.zip 的 Assembly/BUILD-KO.md。独立审查过的核心请在 launcher 中执行下列命令。INPUT_PAYLOAD 为解压后的 Play/payload，NEW_CORE 为可执行文件，REVIEWED_SHA256 为核实后的哈希，NEW_OUTPUT 为尚不存在的目录。新的个人副本应保留 Play/Setup.exe、Play/payload、Play/QR-P086 和 CRT-TERMS.txt。使用验证过的 Engine 和 runtime，不要关闭目录、GUI 或 QR 检查。
+
+~~~powershell
+node assemble.cjs INPUT_PAYLOAD NEW_OUTPUT NEW_CORE REVIEWED_SHA256 INPUT_PAYLOAD/Engine VC_REDIST_X64_MICROSOFT.VC143.CRT
+node verify-input.cjs NEW_OUTPUT REVIEWED_SHA256
+powershell.exe -NoProfile -ExecutionPolicy RemoteSigned -File compile.ps1 NEW_OUTPUT
+~~~
+
+此次仅对允许选择后续版本的 SoundTouch 2.3.3 和适用的 GCC 13.2.0 libiberty 输入选择 LGPL 3。未改用普通 GPL，也不撤销旧许可、例外或版权。见 rights/inputs-v3.tsv、core/recipe.json 和 core/inputs.json。按 GPL 3 第6条及 LGPL 3 第4条(d)(0)，三个免费源码包提供重新构建和链接所需的库及应用程序材料。允许个人修改和为调试这些修改进行逆向工程。请阅读 KXI-NOTICES.txt 或 View all notices。
+
+[QR-P086.zip](https://github.com/hjp7208/kofxi-online/releases/download/v0.6.0-beta.1/QR-P086.zip) · [CRT-TERMS.txt](https://github.com/hjp7208/kofxi-online/releases/download/v0.6.0-beta.1/CRT-TERMS.txt) · [SHA256SUMS.txt](https://github.com/hjp7208/kofxi-online/releases/download/v0.6.0-beta.1/SHA256SUMS.txt)
+
+- QR-P086/SHA256SUMS.txt SHA-256 5772df6529888c9f10f6d37f4a36d7b68c89c7cef2686ff68caee0e42602ee98
+- Play/Setup.exe SHA-256 7e25749334454c4bcaf35d61096d14a61795e64ddaaf9bf000037e2e50ebad65
+- Engine/node.exe (26.13.0 x64) SHA-256 14319838b3f355e0398c13569a90270bce4fc68f25189f58c59b03dadae0e6d5
+- pcsx2-qt.exe SHA-256 dc7353a3598d0fa9202d80ea702ad88e231398f2698ea4ff54212b28f36191fa
+
+下方保留原文历史记录。旧文件名、发布状态、文件数、哈希值和政策草案仅对应当时的版本。
+
+<a name="ko"></a>
+
+## 한국어
+
+현재 공개된 사전판 안내입니다. 호환성을 위해 파일명의 `-KO`를 유지합니다. 과거 판본명과 검토 기록은 당시 이력입니다. 각 구성 요소에는 해당 라이선스 원문과 제삼자 고지가 적용됩니다.
+
+Source-Launcher.zip, Source-Core.zip, Source-Deps.zip을 쓰기 가능한 새 짧은 경로에 함께 푸세요. 배포 ZIP의 Play/payload는 읽기 전용 입력입니다. GitHub 자동 소스에는 코어·의존 입력이 빠집니다. 아래 개발 도구로 직렬 빌드하고 PDB·응답 파일·객체·임시 파일·로그·개인 경로는 로컬에만 두세요. 해시가 다르면 원인부터 확인하세요. 비트 동일성과 온라인 호환은 보장되지 않습니다.
+
+Windows x64 · Windows PowerShell · VS 2022 Build Tools · MSVC 14.44.35207 x64 · Windows SDK 10.0.26100.0 · Node.js 26 · Git for Windows · patch · tar · Ninja · CMake · Python 3.10+ · NASM
+
+아래 순서로 직렬 실행하세요. ROOT는 드라이브 루트 바로 아래 새 짧은 경로, TOOLS는 ninja/ninja.exe, cmake/bin/cmake.exe, python/python.exe를 포함하는 공백 없는 절대 경로입니다. b123은 실제 생성 위치로 바꿉니다. 같은 트리 11단계가 중단된 경우에만 resume11.cmd ROOT TOOLS 후 sdk.ps1에 -First 12를 사용하세요. 정상 완료 시 재개 절차는 생략합니다.
+
+~~~powershell
+.\sdk.ps1 -NewRoot ROOT -Tools TOOLS
+node rights/restore-sdk.cjs core ROOT/deps-inputs --restore
+node proof.cjs
+.\fresh-core.cmd
+node proof.cjs b123
+.\seven.cmd ROOT/deps-inputs seven TOOLS/ninja/ninja.exe
+.\blend.cmd LLVM_MINGW_CLANG_EXE
+~~~
+
+재링크한 7개를 우선하고 나머지는 COMPONENTS.tsv에 따라 ROOT/deps/bin과 ROOT/deps/plugins에서 고르세요. ABI·출처·기능을 확인한 뒤 개인용 launcher/base.json의 해당 external과 files만 바꾸세요. 핀 일괄 치환은 피하세요. VC26W는 VCRuntimeChecker.cpp의 UTF-16 할당을 고쳐 404.obj만 재컴파일하고 객체 813개·라이브러리 24개·리소스 1개를 재사용했습니다. delta-vc26w.json을 참조하세요. 과거 proof-vc26과 fixture2.ps1은 제외했습니다. 이번 포장은 네이티브 출력에 영향이 없습니다.
+
+표준 조립은 Build-Notices.zip의 Assembly/BUILD-KO.md를 따르세요. 별도로 검토한 코어는 launcher에서 아래 명령을 실행하세요. INPUT_PAYLOAD는 압축을 푼 Play/payload, NEW_CORE는 실행 파일, REVIEWED_SHA256은 검토한 해시, NEW_OUTPUT은 미존재 폴더입니다. 새 개인용 사본에 Play/Setup.exe, Play/payload, Play/QR-P086과 CRT-TERMS.txt를 함께 두세요. 검증한 Engine과 runtime을 사용하고 목록·GUI·QR 검증을 끄지 마세요.
+
+~~~powershell
+node assemble.cjs INPUT_PAYLOAD NEW_OUTPUT NEW_CORE REVIEWED_SHA256 INPUT_PAYLOAD/Engine VC_REDIST_X64_MICROSOFT.VC143.CRT
+node verify-input.cjs NEW_OUTPUT REVIEWED_SHA256
+powershell.exe -NoProfile -ExecutionPolicy RemoteSigned -File compile.ps1 NEW_OUTPUT
+~~~
+
+이번 제공에는 후속 판본 선택이 허용된 SoundTouch 2.3.3과 GCC 13.2.0 libiberty 해당 입력에만 LGPL 3을 선택했습니다. 일반 GPL로 전환하거나 기존 허가·예외·저작권을 없애지 않습니다. rights/inputs-v3.tsv, core/recipe.json, core/inputs.json을 참조하세요. GPL 3 제6조 및 LGPL 3 제4조(d)(0)에 따라 무료 소스 3개에 라이브러리와 응용 코드의 재빌드·재결합 자료를 제공합니다. 개인 수정과 그 디버깅을 위한 역공학을 허용합니다. KXI-NOTICES.txt 또는 View all notices를 확인하세요.
+
+[QR-P086.zip](https://github.com/hjp7208/kofxi-online/releases/download/v0.6.0-beta.1/QR-P086.zip) · [CRT-TERMS.txt](https://github.com/hjp7208/kofxi-online/releases/download/v0.6.0-beta.1/CRT-TERMS.txt) · [SHA256SUMS.txt](https://github.com/hjp7208/kofxi-online/releases/download/v0.6.0-beta.1/SHA256SUMS.txt)
+
+- QR-P086/SHA256SUMS.txt SHA-256 5772df6529888c9f10f6d37f4a36d7b68c89c7cef2686ff68caee0e42602ee98
+- Play/Setup.exe SHA-256 7e25749334454c4bcaf35d61096d14a61795e64ddaaf9bf000037e2e50ebad65
+- Engine/node.exe (26.13.0 x64) SHA-256 14319838b3f355e0398c13569a90270bce4fc68f25189f58c59b03dadae0e6d5
+- pcsx2-qt.exe SHA-256 dc7353a3598d0fa9202d80ea702ad88e231398f2698ea4ff54212b28f36191fa
+
+아래는 원문 이력입니다. 과거 파일명·공개 상태·구성 수량·해시·정책 초안은 당시 판본에만 해당합니다.
+
+---
+
+## Archive / REBUILD-KO.md
+
 > 이 사전판에는 과거 분석 결과 proof-vc26 및 시험용 fixture2.ps1을 포함하지 않는다. 아래 과거 판본의 구성 기록은 이력이다.
 
 > KOF XI Online v0.6.0-beta.1 · Windows x64 (JP) · 사전 공개용 게시 전 후보. 아래 과거 판본·내부 검토 표시는 기술 이력이다. 현재 공급 안내는 rights/DELIVERY-KO.md, 조립은 Build-Notices.zip의 Assembly/BUILD-KO.md를 따른다.

@@ -8,7 +8,7 @@
 
 **[Download the installer](https://github.com/hjp7208/kofxi-online/releases/download/v0.6.0-beta.1/KOFXI-Online-v0.6.0-beta.1-win-x64-Setup.zip)** · `KOFXI-Online-v0.6.0-beta.1-win-x64-Setup.zip`
 
-SHA-256 `c65726c82736f69c7889aa4d0b65df1ed31f5b87995b371545107a89da44020c`
+SHA-256 `67bb9fa2cc20922c2a7c72bdaa5f591813b2636bf44875252fe7c2f952fd72eb`
 
 This unofficial tool adds online play to the Japanese PS2 edition of KOF XI. The launcher is v0.6.0-beta.1. The QR game patch is v0.3.3. An individual developer provides it free of charge, without ads, project sponsorships or paid perks. Microsoft, ATG, SNK and PCSX2 do not endorse this project and are not affiliated with it.
 
@@ -41,7 +41,7 @@ CRT-TERMS.txt SHA-256 `4c46f4e8a20d5497e3c0100cdeda7f08cafa1b59f5e6949c431d59d0a
 
 There is no pre-download acceptance step. Downloading or using GitHub does not constitute consent. Setup requests explicit consent before writing files during installation, update or repair. Select **Decline** or close the dialog to cancel. Maintenance without changes and game launches do not prompt again. Acceptance alone grants no right to redistribute the DLLs.
 
-Sources and notices are available without CRT acceptance, an account or personal details. For rebuilding, use all three source archives and `Assembly/BUILD-KO.md` (Korean) in `Build-Notices.zip`. GitHub’s automatic source archive alone is insufficient.
+Sources and notices are available without CRT acceptance, an account or personal details. For rebuilding, use all three source archives and `Assembly/BUILD-KO.md` in `Build-Notices.zip`. GitHub’s automatic source archive alone is insufficient.
 
 [Source-Launcher.zip](https://github.com/hjp7208/kofxi-online/releases/download/v0.6.0-beta.1/Source-Launcher.zip) · [Source-Core.zip](https://github.com/hjp7208/kofxi-online/releases/download/v0.6.0-beta.1/Source-Core.zip) · [Source-Deps.zip](https://github.com/hjp7208/kofxi-online/releases/download/v0.6.0-beta.1/Source-Deps.zip)
 
@@ -51,11 +51,11 @@ The launcher and installer use GPL-3.0-or-later for project-authored code. Exist
 
 RC3, pre-publication labels and `HOLD.md` in frozen files reflect build history. Publication does not imply additional permission from third parties.
 
-[Binary source commit 49c69d9ce339b7a70fe1c45a9fc8b3bebf7a3ee9](https://github.com/hjp7208/kofxi-online/commit/49c69d9ce339b7a70fe1c45a9fc8b3bebf7a3ee9) · [License map](https://github.com/hjp7208/kofxi-online/blob/v0.6.0-beta.1/LICENSE-MAP.md)
+[Initial source 49c69d9ce339b7a70fe1c45a9fc8b3bebf7a3ee9](https://github.com/hjp7208/kofxi-online/commit/49c69d9ce339b7a70fe1c45a9fc8b3bebf7a3ee9) · [License map](https://github.com/hjp7208/kofxi-online/blob/main/LICENSE-MAP.md)
 
-[SHA256SUMS.txt](https://github.com/hjp7208/kofxi-online/releases/download/v0.6.0-beta.1/SHA256SUMS.txt) · SHA-256 `afe0006c0407cefd29f3146eb093f8e168355f4ba18898964cb8ba685c982ad1`
+[SHA256SUMS.txt](https://github.com/hjp7208/kofxi-online/releases/download/v0.6.0-beta.1/SHA256SUMS.txt)
 
-Both downloads below are multilingual. The filenames retain `-KO` to keep existing links working. The tagged `ASSET-HASHES.txt` records the first publication. Use the current `SHA256SUMS.txt` for these revised documents. The ZIPs, including the Korean documents inside them, are unchanged.
+The two multilingual downloads retain `-KO` for link compatibility. Project guides in the ZIPs also use four languages. Original licenses and historical records keep their original language. The v0.6.0-beta.1 tag and its ASSET-HASHES.txt identify the initial publication. For the current documentation revision, use the updated SHA256SUMS.txt and the packaging commit linked on the release page. Only Setup was recompiled to pin the new QR manifest. The launcher GUI, core and patch engine are unchanged.
 
 [README-KO.md](https://github.com/hjp7208/kofxi-online/releases/download/v0.6.0-beta.1/README-KO.md) · [RELEASE-KO.md](https://github.com/hjp7208/kofxi-online/releases/download/v0.6.0-beta.1/RELEASE-KO.md)
 
@@ -67,7 +67,7 @@ Both downloads below are multilingual. The filenames retain `-KO` to keep existi
 
 **[インストール用 ZIP をダウンロード](https://github.com/hjp7208/kofxi-online/releases/download/v0.6.0-beta.1/KOFXI-Online-v0.6.0-beta.1-win-x64-Setup.zip)** · `KOFXI-Online-v0.6.0-beta.1-win-x64-Setup.zip`
 
-SHA-256 `c65726c82736f69c7889aa4d0b65df1ed31f5b87995b371545107a89da44020c`
+SHA-256 `67bb9fa2cc20922c2a7c72bdaa5f591813b2636bf44875252fe7c2f952fd72eb`
 
 日本版 PS2『KOF XI』でオンライン対戦を行うための非公式ツールです。ランチャーは v0.6.0-beta.1、ゲーム用 QR パッチは v0.3.3 です。個人開発者が完全無料で提供し、広告、プロジェクトに紐づく支援金、有料特典はありません。Microsoft、ATG、SNK、PCSX2 との提携や各社・団体による公認、保証はありません。
 
@@ -100,7 +100,7 @@ CRT-TERMS.txt SHA-256 `4c46f4e8a20d5497e3c0100cdeda7f08cafa1b59f5e6949c431d59d0a
 
 ダウンロード前の同意手続きはなく、ダウンロードや GitHub の利用を同意とはみなしません。インストール、更新、修復でファイルを書き込む前に Setup が明示的な同意を求めます。**Decline** またはダイアログを閉じる操作で中止できます。変更のない保守やゲーム起動時には再確認しません。同意だけで DLL の再配布権は得られません。
 
-ソースと告知は CRT への同意、アカウント、個人情報の提出なしで取得できます。再構築にはソース ZIP 3 点と `Build-Notices.zip` 内の `Assembly/BUILD-KO.md`（韓国語）を使用してください。GitHub の自動生成ソースだけでは不足します。
+ソースと告知は CRT への同意、アカウント、個人情報の提出なしで取得できます。再構築にはソース ZIP 3 点と `Build-Notices.zip` 内の `Assembly/BUILD-KO.md`を使用してください。GitHub の自動生成ソースだけでは不足します。
 
 [Source-Launcher.zip](https://github.com/hjp7208/kofxi-online/releases/download/v0.6.0-beta.1/Source-Launcher.zip) · [Source-Core.zip](https://github.com/hjp7208/kofxi-online/releases/download/v0.6.0-beta.1/Source-Core.zip) · [Source-Deps.zip](https://github.com/hjp7208/kofxi-online/releases/download/v0.6.0-beta.1/Source-Deps.zip)
 
@@ -110,11 +110,11 @@ CRT-TERMS.txt SHA-256 `4c46f4e8a20d5497e3c0100cdeda7f08cafa1b59f5e6949c431d59d0a
 
 保存された RC3 や公開前の表記、`HOLD.md` は作成当時の記録です。公開によって第三者から追加の許可を得たことにはなりません。
 
-[バイナリに対応するコミット 49c69d9ce339b7a70fe1c45a9fc8b3bebf7a3ee9](https://github.com/hjp7208/kofxi-online/commit/49c69d9ce339b7a70fe1c45a9fc8b3bebf7a3ee9) · [ライセンス一覧](https://github.com/hjp7208/kofxi-online/blob/v0.6.0-beta.1/LICENSE-MAP.md)
+[初回ソース 49c69d9ce339b7a70fe1c45a9fc8b3bebf7a3ee9](https://github.com/hjp7208/kofxi-online/commit/49c69d9ce339b7a70fe1c45a9fc8b3bebf7a3ee9) · [ライセンス一覧](https://github.com/hjp7208/kofxi-online/blob/main/LICENSE-MAP.md)
 
-[SHA256SUMS.txt](https://github.com/hjp7208/kofxi-online/releases/download/v0.6.0-beta.1/SHA256SUMS.txt) · SHA-256 `afe0006c0407cefd29f3146eb093f8e168355f4ba18898964cb8ba685c982ad1`
+[SHA256SUMS.txt](https://github.com/hjp7208/kofxi-online/releases/download/v0.6.0-beta.1/SHA256SUMS.txt)
 
-下記の 2 文書はどちらも多言語版です。既存のリンクを維持するためファイル名の `-KO` は残しています。タグ内の `ASSET-HASHES.txt` は初回公開時の記録です。改訂した文書の照合には現行の `SHA256SUMS.txt` を使用してください。ZIP とその中の韓国語文書に変更はありません。
+多言語版の2文書はリンク互換のため `-KO` を維持します。ZIP 内のプロジェクト手引きも4言語です。ライセンス原文と履歴は原語を保持します。v0.6.0-beta.1 タグと当時の ASSET-HASHES.txt は初回公開の記録です。現行版は最新 SHA256SUMS.txt とリリース画面に記載の梱包コミットで確認してください。新しい QR 一覧の固定のため Setup のみ再コンパイルし、ランチャー GUI、コア、適用エンジンは変更していません。
 
 [README-KO.md](https://github.com/hjp7208/kofxi-online/releases/download/v0.6.0-beta.1/README-KO.md) · [RELEASE-KO.md](https://github.com/hjp7208/kofxi-online/releases/download/v0.6.0-beta.1/RELEASE-KO.md)
 
@@ -126,7 +126,7 @@ CRT-TERMS.txt SHA-256 `4c46f4e8a20d5497e3c0100cdeda7f08cafa1b59f5e6949c431d59d0a
 
 **[下载安装包](https://github.com/hjp7208/kofxi-online/releases/download/v0.6.0-beta.1/KOFXI-Online-v0.6.0-beta.1-win-x64-Setup.zip)** · `KOFXI-Online-v0.6.0-beta.1-win-x64-Setup.zip`
 
-SHA-256 `c65726c82736f69c7889aa4d0b65df1ed31f5b87995b371545107a89da44020c`
+SHA-256 `67bb9fa2cc20922c2a7c72bdaa5f591813b2636bf44875252fe7c2f952fd72eb`
 
 这是用于日版 PS2《KOF XI》联机对战的非官方工具。启动器版本为 v0.6.0-beta.1，游戏 QR 补丁版本为 v0.3.3。个人开发者完全免费提供本项目，无广告、不接受与本项目相关的赞助、不提供付费特权。本项目与 Microsoft、ATG、SNK、PCSX2 无合作关系，也未获得其官方认可或担保。
 
@@ -159,7 +159,7 @@ CRT-TERMS.txt SHA-256 `4c46f4e8a20d5497e3c0100cdeda7f08cafa1b59f5e6949c431d59d0a
 
 下载前无需同意，下载或使用 GitHub 均不视为同意。安装、更新或修复写入文件前，Setup 会要求明确同意。点击 **Decline** 或关闭对话框可取消。没有改动的维护操作和启动游戏时不会再次询问。仅接受条款不会获得 DLL 再分发权。
 
-源代码和声明无需接受 CRT 条款、注册账号或提交个人信息即可获取。重新构建请使用下方三个源码压缩包及 `Build-Notices.zip` 中的 `Assembly/BUILD-KO.md`（韩文）。仅使用 GitHub 自动生成的源码包并不完整。
+源代码和声明无需接受 CRT 条款、注册账号或提交个人信息即可获取。重新构建请使用下方三个源码压缩包及 `Build-Notices.zip` 中的 `Assembly/BUILD-KO.md`。仅使用 GitHub 自动生成的源码包并不完整。
 
 [Source-Launcher.zip](https://github.com/hjp7208/kofxi-online/releases/download/v0.6.0-beta.1/Source-Launcher.zip) · [Source-Core.zip](https://github.com/hjp7208/kofxi-online/releases/download/v0.6.0-beta.1/Source-Core.zip) · [Source-Deps.zip](https://github.com/hjp7208/kofxi-online/releases/download/v0.6.0-beta.1/Source-Deps.zip)
 
@@ -169,11 +169,11 @@ CRT-TERMS.txt SHA-256 `4c46f4e8a20d5497e3c0100cdeda7f08cafa1b59f5e6949c431d59d0a
 
 存档中的 RC3、发布前标记及 `HOLD.md` 是制作时的记录。公开发布不代表获得第三方的额外许可。
 
-[二进制文件对应的提交 49c69d9ce339b7a70fe1c45a9fc8b3bebf7a3ee9](https://github.com/hjp7208/kofxi-online/commit/49c69d9ce339b7a70fe1c45a9fc8b3bebf7a3ee9) · [许可证一览](https://github.com/hjp7208/kofxi-online/blob/v0.6.0-beta.1/LICENSE-MAP.md)
+[首次发布源码 49c69d9ce339b7a70fe1c45a9fc8b3bebf7a3ee9](https://github.com/hjp7208/kofxi-online/commit/49c69d9ce339b7a70fe1c45a9fc8b3bebf7a3ee9) · [许可证一览](https://github.com/hjp7208/kofxi-online/blob/main/LICENSE-MAP.md)
 
-[SHA256SUMS.txt](https://github.com/hjp7208/kofxi-online/releases/download/v0.6.0-beta.1/SHA256SUMS.txt) · SHA-256 `afe0006c0407cefd29f3146eb093f8e168355f4ba18898964cb8ba685c982ad1`
+[SHA256SUMS.txt](https://github.com/hjp7208/kofxi-online/releases/download/v0.6.0-beta.1/SHA256SUMS.txt)
 
-下方两份文档均为多语言版本。为兼容原有链接，文件名保留 `-KO`。标签中的 `ASSET-HASHES.txt` 记录首次发布时的文件。请使用当前的 `SHA256SUMS.txt` 核对修订后的文档。ZIP 及其内部的韩文文档均未更改。
+两份多语言文档保留 `-KO` 以兼容原链接。ZIP 内的项目指南也提供四种语言。原始许可及历史记录保持原文。v0.6.0-beta.1 标签及其中的 ASSET-HASHES.txt 记录首次发布。当前文档修订请使用最新 SHA256SUMS.txt 和发布页列出的打包提交。仅为固定新 QR 清单重新编译了 Setup，启动器 GUI、核心和补丁引擎不变。
 
 [README-KO.md](https://github.com/hjp7208/kofxi-online/releases/download/v0.6.0-beta.1/README-KO.md) · [RELEASE-KO.md](https://github.com/hjp7208/kofxi-online/releases/download/v0.6.0-beta.1/RELEASE-KO.md)
 
@@ -185,7 +185,7 @@ CRT-TERMS.txt SHA-256 `4c46f4e8a20d5497e3c0100cdeda7f08cafa1b59f5e6949c431d59d0a
 
 **[설치 ZIP 다운로드](https://github.com/hjp7208/kofxi-online/releases/download/v0.6.0-beta.1/KOFXI-Online-v0.6.0-beta.1-win-x64-Setup.zip)** · `KOFXI-Online-v0.6.0-beta.1-win-x64-Setup.zip`
 
-SHA-256 `c65726c82736f69c7889aa4d0b65df1ed31f5b87995b371545107a89da44020c`
+SHA-256 `67bb9fa2cc20922c2a7c72bdaa5f591813b2636bf44875252fe7c2f952fd72eb`
 
 PS2 일본판 KOF XI 온라인 대전을 위한 비공식 도구입니다. 런처는 v0.6.0-beta.1, QR 게임 패치는 v0.3.3입니다. 개인 개발자가 완전 무료로 운영하며 광고·프로젝트 연계 후원·유료 혜택이 없습니다. Microsoft, ATG, SNK, PCSX2의 공식 제품이나 보증·제휴를 뜻하지 않습니다.
 
@@ -218,7 +218,7 @@ CRT-TERMS.txt SHA-256 `4c46f4e8a20d5497e3c0100cdeda7f08cafa1b59f5e6949c431d59d0a
 
 다운로드 전 동의 절차가 없으며 다운로드나 GitHub 이용을 동의로 간주하지 않습니다. 설치·업데이트·복구에서 파일을 쓰기 전에 Setup이 명시적으로 동의를 요청합니다. **Decline** 또는 닫기로 취소할 수 있습니다. 변경 없는 정비와 게임 실행 때는 다시 묻지 않습니다. 수락만으로 DLL 재유통 권한이 생기지 않습니다.
 
-소스와 고지는 CRT 동의, 계정, 개인정보 제출 없이 받을 수 있습니다. 재조립에는 소스 ZIP 3개와 `Build-Notices.zip`의 `Assembly/BUILD-KO.md`(한국어)를 사용하세요. GitHub 자동 생성 소스만으로는 부족합니다.
+소스와 고지는 CRT 동의, 계정, 개인정보 제출 없이 받을 수 있습니다. 재조립에는 소스 ZIP 3개와 `Build-Notices.zip`의 `Assembly/BUILD-KO.md`를 사용하세요. GitHub 자동 생성 소스만으로는 부족합니다.
 
 [Source-Launcher.zip](https://github.com/hjp7208/kofxi-online/releases/download/v0.6.0-beta.1/Source-Launcher.zip) · [Source-Core.zip](https://github.com/hjp7208/kofxi-online/releases/download/v0.6.0-beta.1/Source-Core.zip) · [Source-Deps.zip](https://github.com/hjp7208/kofxi-online/releases/download/v0.6.0-beta.1/Source-Deps.zip)
 
@@ -228,10 +228,10 @@ CRT-TERMS.txt SHA-256 `4c46f4e8a20d5497e3c0100cdeda7f08cafa1b59f5e6949c431d59d0a
 
 동결 자료의 RC3와 게시 전 후보 표기, `HOLD.md`는 당시 제작 이력입니다. 게시 자체가 제삼자 권리자의 추가 허가를 뜻하지 않습니다.
 
-[바이너리 대응 커밋 49c69d9ce339b7a70fe1c45a9fc8b3bebf7a3ee9](https://github.com/hjp7208/kofxi-online/commit/49c69d9ce339b7a70fe1c45a9fc8b3bebf7a3ee9) · [라이선스 지도](https://github.com/hjp7208/kofxi-online/blob/v0.6.0-beta.1/LICENSE-MAP.md)
+[최초 공개 소스 49c69d9ce339b7a70fe1c45a9fc8b3bebf7a3ee9](https://github.com/hjp7208/kofxi-online/commit/49c69d9ce339b7a70fe1c45a9fc8b3bebf7a3ee9) · [라이선스 지도](https://github.com/hjp7208/kofxi-online/blob/main/LICENSE-MAP.md)
 
-[SHA256SUMS.txt](https://github.com/hjp7208/kofxi-online/releases/download/v0.6.0-beta.1/SHA256SUMS.txt) · SHA-256 `afe0006c0407cefd29f3146eb093f8e168355f4ba18898964cb8ba685c982ad1`
+[SHA256SUMS.txt](https://github.com/hjp7208/kofxi-online/releases/download/v0.6.0-beta.1/SHA256SUMS.txt)
 
-아래 두 문서는 모두 다국어판입니다. 기존 링크가 작동하도록 파일명의 `-KO`를 유지했습니다. 태그의 `ASSET-HASHES.txt`는 최초 게시 시점의 기록입니다. 개정 문서는 현재 `SHA256SUMS.txt`로 확인하세요. ZIP과 그 안의 한국어 문서는 그대로입니다.
+두 다국어 문서는 기존 링크를 위해 `-KO`를 유지합니다. ZIP 안의 프로젝트 안내도 네 언어이며 라이선스 원문과 이력은 원래 언어로 보존합니다. v0.6.0-beta.1 태그와 당시 ASSET-HASHES.txt는 최초 공개 기록입니다. 현재 문서 개정판은 새 SHA256SUMS.txt와 릴리스에 표시한 패키징 커밋으로 확인하세요. 새 QR 목록 고정을 위해 Setup만 다시 컴파일했습니다. 런처 GUI·코어·패치 엔진은 그대로입니다.
 
 [README-KO.md](https://github.com/hjp7208/kofxi-online/releases/download/v0.6.0-beta.1/README-KO.md) · [RELEASE-KO.md](https://github.com/hjp7208/kofxi-online/releases/download/v0.6.0-beta.1/RELEASE-KO.md)
