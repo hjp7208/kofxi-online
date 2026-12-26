@@ -1,7 +1,7 @@
 File	SHA256	Source_or_supply
-Setup.exe	7e25749334454c4bcaf35d61096d14a61795e64ddaaf9bf000037e2e50ebad65	Source-Launcher / Install.in.cs, Find5.cs, gui, compile.ps1
+Setup.exe	219ed60bd6a54314261dfdf8bbcf12a8f7fabb596b334b8051a7cea09378a3cb	Source-Launcher / Install.in.cs, Find5.cs, gui, compile.ps1
 payload/Engine/node.exe	14319838b3f355e0398c13569a90270bce4fc68f25189f58c59b03dadae0e6d5	External Node.js 26.13.0 / NODE-LICENSE.rtf
-payload/KOF XI Direct Menu.exe	1f2fbc9060f1f4af670dbb44daae5e4e6e2db6f9be2c03c33d12289bf3fe039c	Source-Launcher / gui, compile.ps1
+payload/KOF XI Direct Menu.exe	150844e6128117da67cc305d5c84a30ceb88faad7772c14b9a0909a828bfb06b	Source-Launcher / gui, compile.ps1
 payload/KOFXI-v06-QR-Order/runtime/Qt6Core.dll	997cdaecad5acefea2363910eaf2c7b045dcb1ee07125ac0811cfb33dba3f23b	Source-Deps / qtbase-everywhere-src-6.9.0/src/corelib/kernel/qcoreapplication.cpp / dep-11.cmd / dep-11.cmd + Source-Launcher rights/dll7.cjs (dll7.tsv)
 payload/KOFXI-v06-QR-Order/runtime/Qt6Gui.dll	8b2a3be517ecbd52b5541c0e89557096fb56666caf3411276052904c7e001145	Source-Deps / qtbase-everywhere-src-6.9.0/src/gui/kernel/qguiapplication.cpp / dep-11.cmd / dep-11.cmd + Source-Launcher rights/dll7.cjs (dll7.tsv)
 payload/KOFXI-v06-QR-Order/runtime/Qt6Network.dll	41045e7542a61a3b52104ba682cde7e718a1ba958250d2a0a3e48aab400eddb6	Source-Deps / qtbase-everywhere-src-6.9.0/src/network/access/qnetworkaccessmanager.cpp / dep-11.cmd / dep-11.cmd + Source-Launcher rights/dll7.cjs (dll7.tsv)

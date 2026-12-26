@@ -26,12 +26,12 @@ For a normal install use only the Setup ZIP. For managed assembly use a fresh sh
 python -B build/Assembly/assemble.py src/launcher input/Play/payload QR-P086.zip new input/README-KO.md
 ~~~
 
-The output is new/Setup.zip. Use an unused destination. Review COMPONENTS.tsv, INSTALL-FILES.sha256, launcher/base.json, crt.json and the supplier terms first. Preserve Engine/NODE-LICENSE.rtf. The standard script rebuilds GUI and Setup. This documentation revision rebuilt only Setup against the original GUI hash and the new QR list. Build times, IDs and resulting pins may differ. Recheck every changed input, signature and update target. Never substitute a private build into an installed release.
+The output is new/Setup.zip. Use an unused destination. Review COMPONENTS.tsv, INSTALL-FILES.sha256, launcher/base.json, crt.json and the supplier terms. Preserve Engine/NODE-LICENSE.rtf. The script rebuilds the GUI including QrImageCache.cs and binds Setup to its digest. Build IDs and hashes may differ. Verify all pins and update targets. Keep private builds separate.
 
 [QR-P086.zip](https://github.com/hjp7208/kofxi-online/releases/download/v0.6.0-beta.1/QR-P086.zip) · [CRT-TERMS.txt](https://github.com/hjp7208/kofxi-online/releases/download/v0.6.0-beta.1/CRT-TERMS.txt) · [SHA256SUMS.txt](https://github.com/hjp7208/kofxi-online/releases/download/v0.6.0-beta.1/SHA256SUMS.txt)
 
 - QR-P086/SHA256SUMS.txt SHA-256 5772df6529888c9f10f6d37f4a36d7b68c89c7cef2686ff68caee0e42602ee98
-- Play/Setup.exe SHA-256 7e25749334454c4bcaf35d61096d14a61795e64ddaaf9bf000037e2e50ebad65
+- Play/Setup.exe SHA-256 219ed60bd6a54314261dfdf8bbcf12a8f7fabb596b334b8051a7cea09378a3cb
 - Engine/node.exe (26.13.0 x64) SHA-256 14319838b3f355e0398c13569a90270bce4fc68f25189f58c59b03dadae0e6d5
 - pcsx2-qt.exe SHA-256 dc7353a3598d0fa9202d80ea702ad88e231398f2698ea4ff54212b28f36191fa
 
@@ -61,12 +61,12 @@ powershell.exe -NoProfile -ExecutionPolicy RemoteSigned -File compile.ps1 NEW_OU
 python -B build/Assembly/assemble.py src/launcher input/Play/payload QR-P086.zip new input/README-KO.md
 ~~~
 
-出力は new/Setup.zip です。未使用の出力先を指定します。先に COMPONENTS.tsv、INSTALL-FILES.sha256、launcher/base.json、crt.json と提供条件を確認し、Engine/NODE-LICENSE.rtf を保持します。通常スクリプトは GUI と Setup を作り直します。今回は既存 GUI のハッシュと新しい QR 一覧で Setup のみを再構築しました。時刻、ID、結果のハッシュは変わり得ます。変更入力、署名、更新対象を確認し、インストール済みの版に個人ビルドを上書きしないでください。
+出力は new/Setup.zip です。未使用の場所を指定し、COMPONENTS.tsv、INSTALL-FILES.sha256、launcher/base.json、crt.json と提供条件を確認してください。Engine/NODE-LICENSE.rtf を保持します。QrImageCache.cs を含む GUI を再構築し、Setup にそのハッシュを設定します。ビルド ID とハッシュは異なる場合があります。全ハッシュと更新対象を確認し、個人ビルドは分離してください。
 
 [QR-P086.zip](https://github.com/hjp7208/kofxi-online/releases/download/v0.6.0-beta.1/QR-P086.zip) · [CRT-TERMS.txt](https://github.com/hjp7208/kofxi-online/releases/download/v0.6.0-beta.1/CRT-TERMS.txt) · [SHA256SUMS.txt](https://github.com/hjp7208/kofxi-online/releases/download/v0.6.0-beta.1/SHA256SUMS.txt)
 
 - QR-P086/SHA256SUMS.txt SHA-256 5772df6529888c9f10f6d37f4a36d7b68c89c7cef2686ff68caee0e42602ee98
-- Play/Setup.exe SHA-256 7e25749334454c4bcaf35d61096d14a61795e64ddaaf9bf000037e2e50ebad65
+- Play/Setup.exe SHA-256 219ed60bd6a54314261dfdf8bbcf12a8f7fabb596b334b8051a7cea09378a3cb
 - Engine/node.exe (26.13.0 x64) SHA-256 14319838b3f355e0398c13569a90270bce4fc68f25189f58c59b03dadae0e6d5
 - pcsx2-qt.exe SHA-256 dc7353a3598d0fa9202d80ea702ad88e231398f2698ea4ff54212b28f36191fa
 
@@ -96,12 +96,12 @@ powershell.exe -NoProfile -ExecutionPolicy RemoteSigned -File compile.ps1 NEW_OU
 python -B build/Assembly/assemble.py src/launcher input/Play/payload QR-P086.zip new input/README-KO.md
 ~~~
 
-输出为 new/Setup.zip，须使用未占用的目标。先核对 COMPONENTS.tsv、INSTALL-FILES.sha256、launcher/base.json、crt.json 和供应方条款。保留 Engine/NODE-LICENSE.rtf。标准脚本重建 GUI 和 Setup。本次文档修订仅根据原 GUI 哈希和新 QR 清单重建 Setup。时间、ID 和校验值可能不同。请复核变更输入、签名和更新目标，不要用个人构建覆盖已安装版本。
+输出为 new/Setup.zip。请使用空的新位置。检查 COMPONENTS.tsv、INSTALL-FILES.sha256、launcher/base.json、crt.json 及供应商条款。保留 Engine/NODE-LICENSE.rtf。脚本重新构建含 QrImageCache.cs 的 GUI 并在 Setup 中固定其摘要。构建 ID 和哈希可能不同。请核对所有摘要和更新目标，隔离个人构建。
 
 [QR-P086.zip](https://github.com/hjp7208/kofxi-online/releases/download/v0.6.0-beta.1/QR-P086.zip) · [CRT-TERMS.txt](https://github.com/hjp7208/kofxi-online/releases/download/v0.6.0-beta.1/CRT-TERMS.txt) · [SHA256SUMS.txt](https://github.com/hjp7208/kofxi-online/releases/download/v0.6.0-beta.1/SHA256SUMS.txt)
 
 - QR-P086/SHA256SUMS.txt SHA-256 5772df6529888c9f10f6d37f4a36d7b68c89c7cef2686ff68caee0e42602ee98
-- Play/Setup.exe SHA-256 7e25749334454c4bcaf35d61096d14a61795e64ddaaf9bf000037e2e50ebad65
+- Play/Setup.exe SHA-256 219ed60bd6a54314261dfdf8bbcf12a8f7fabb596b334b8051a7cea09378a3cb
 - Engine/node.exe (26.13.0 x64) SHA-256 14319838b3f355e0398c13569a90270bce4fc68f25189f58c59b03dadae0e6d5
 - pcsx2-qt.exe SHA-256 dc7353a3598d0fa9202d80ea702ad88e231398f2698ea4ff54212b28f36191fa
 
@@ -131,12 +131,12 @@ powershell.exe -NoProfile -ExecutionPolicy RemoteSigned -File compile.ps1 NEW_OU
 python -B build/Assembly/assemble.py src/launcher input/Play/payload QR-P086.zip new input/README-KO.md
 ~~~
 
-출력은 new/Setup.zip입니다. 새 출력 위치를 지정하세요. COMPONENTS.tsv, INSTALL-FILES.sha256, launcher/base.json, crt.json과 공급 조건을 확인하고 Engine/NODE-LICENSE.rtf를 유지하세요. 표준 스크립트는 GUI와 Setup을 모두 빌드합니다. 이번 문서 개정은 기존 GUI 해시와 새 QR 목록으로 Setup만 다시 빌드했습니다. 시각·ID·핀은 달라질 수 있습니다. 변경 입력·서명·업데이트 대상을 다시 확인하고 개인 빌드를 설치본에 덮어쓰지 마세요.
+출력은 new/Setup.zip입니다. 새 위치에 만들고 COMPONENTS.tsv, INSTALL-FILES.sha256, launcher/base.json, crt.json 및 공급 조건을 확인하세요. Engine/NODE-LICENSE.rtf를 보존하세요. QrImageCache.cs를 포함한 GUI를 빌드해 해당 해시를 Setup에 고정합니다. 빌드 ID와 해시는 달라질 수 있습니다. 모든 핀과 업데이트 대상을 확인하고 개인 빌드를 분리하세요.
 
 [QR-P086.zip](https://github.com/hjp7208/kofxi-online/releases/download/v0.6.0-beta.1/QR-P086.zip) · [CRT-TERMS.txt](https://github.com/hjp7208/kofxi-online/releases/download/v0.6.0-beta.1/CRT-TERMS.txt) · [SHA256SUMS.txt](https://github.com/hjp7208/kofxi-online/releases/download/v0.6.0-beta.1/SHA256SUMS.txt)
 
 - QR-P086/SHA256SUMS.txt SHA-256 5772df6529888c9f10f6d37f4a36d7b68c89c7cef2686ff68caee0e42602ee98
-- Play/Setup.exe SHA-256 7e25749334454c4bcaf35d61096d14a61795e64ddaaf9bf000037e2e50ebad65
+- Play/Setup.exe SHA-256 219ed60bd6a54314261dfdf8bbcf12a8f7fabb596b334b8051a7cea09378a3cb
 - Engine/node.exe (26.13.0 x64) SHA-256 14319838b3f355e0398c13569a90270bce4fc68f25189f58c59b03dadae0e6d5
 - pcsx2-qt.exe SHA-256 dc7353a3598d0fa9202d80ea702ad88e231398f2698ea4ff54212b28f36191fa
 

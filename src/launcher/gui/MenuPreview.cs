@@ -485,6 +485,7 @@ internal sealed class MenuPreview : Form
         else if(currentTitleName=="LANGUAGE") SwitchMenu("SETTINGS",0);
         else SwitchMenu(null,currentTitleName=="SETTINGS" ? 3 : 0);
     }
+    readonly QrImageCache qrCache=new QrImageCache(LocalEdition.Size,LocalEdition.Hash);
     bool validating;
     async void Confirm()
     {
@@ -508,7 +509,7 @@ internal sealed class MenuPreview : Form
                 try{
                     pages.DiscoveredImage=null;
                     string chosen=preferences.NetplayIso;
-                    string verified=await System.Threading.Tasks.Task.Run(()=>LocalEdition.Resolve(PackageFiles.Root,chosen));
+                    string verified=await System.Threading.Tasks.Task.Run(()=>LocalEdition.Resolve(PackageFiles.Root,chosen,qrCache));
                     if(IsDisposed||Disposing)return;
                     if(verified==null)MessageBox.Show(this,Messages.Current(LocalEdition.Missing),Text);
                     else {pages.DiscoveredImage=verified;SwitchMenu(key,0);}

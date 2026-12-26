@@ -1,4 +1,4 @@
-﻿// SPDX-License-Identifier: GPL-3.0-or-later
+// SPDX-License-Identifier: GPL-3.0-or-later
 using System;
 using System.IO;
 using System.Linq;
@@ -32,33 +32,35 @@ namespace KofXiOnline {
             return File.Exists(file);
         }catch(Exception){return false;}
     }
-    internal static bool Valid(string path){
+    internal const long Size=2540208128L;
+    internal static bool Valid(string path,QrImageCache cache=null){
+        if(cache!=null)return cache.Valid(path);
         try{
-            if(!Local(path)||new FileInfo(path).Length!=2540208128L)return false;
+            if(!Local(path)||new FileInfo(path).Length!=Size)return false;
             F.Check(path,Hash);return true;
         }catch(Exception){return false;}
     }
     // A user-selected image is never silently substituted with a different file.
-    internal static string Resolve(string root,string manual){
-        if(!String.IsNullOrWhiteSpace(manual))return Valid(manual)?manual:null;
+    internal static string Resolve(string root,string manual,QrImageCache cache=null){
+        if(!String.IsNullOrWhiteSpace(manual))return Valid(manual,cache)?manual:null;
         var file=Paths(root);
         if(!Local(file)||new FileInfo(file).Length>65536)return null;
         var map=new JavaScriptSerializer{MaxJsonLength=65536,RecursionLimit=4}.Deserialize<Dictionary<string,string>>(File.ReadAllText(file));
         string configured;
         if(!map.TryGetValue("iso",out configured))return null;
-        if(!String.IsNullOrEmpty(configured)&&Local(configured))return Valid(configured)?configured:null;
+        if(!String.IsNullOrEmpty(configured)&&Local(configured))return Valid(configured,cache)?configured:null;
         string source=Source(root);
         var menu=Local(source)&&new FileInfo(source).Length<4096?File.ReadAllText(source).Trim():null;
-        return Nearby(menu,root);
+        return Nearby(menu,root,cache);
     }
-    internal static string Nearby(string menu,string root){
+    internal static string Nearby(string menu,string root,QrImageCache cache=null){
         var dirs=new List<string>();
         if(Local(menu))dirs.Add(Path.GetDirectoryName(menu));
         dirs.Add(root);var parent=Directory.GetParent(root.TrimEnd('\\'));
         if(parent!=null)dirs.Add(parent.FullName);
         foreach(var dir in dirs.Distinct(StringComparer.OrdinalIgnoreCase)){
             string path=Path.Combine(dir,Name);
-            if(Valid(path))return path;
+            if(Valid(path,cache))return path;
         }
         return null;
     }
