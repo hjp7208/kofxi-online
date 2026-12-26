@@ -1,0 +1,38 @@
+{
+  "files": {
+    "Setup.exe": {
+      "before": "932ec83034a463f7b78e8e9dae32737bdfb3d7302be357dff2cf38df1a6b68c5",
+      "after": "003931c5d9a160d891431cccf935a2a8a05de4665a3b30b13f22753258e00a4a"
+    },
+    "payload/KOF XI Direct Menu.exe": {
+      "before": "90ebb3e59362976bfdbd3850867b5802c30c52ef1e52c3753bd261bbc002689b",
+      "after": "ed01c9c018d43b2e22e5bb761a1d059905b65f0b4e7091e104c475b2de1e3694"
+    },
+    "payload/order-pin.json": {
+      "before": "4bd552e64e63f32eec5e32bd6778f16b06630a5cae6e31e7a59b150c99ee0727",
+      "after": "56a170c6518db476331a4152c9e525fe18dda2c9b1e3ac047de1c40ba076581e"
+    },
+    "payload/KOFXI-v06-QR-Order/edition-entry.cjs": {
+      "before": "d60c173108358eba88185635225c257bbe1c7a4f8dbd320627a78a347e4c26d7",
+      "after": "ab57df6ddb9b471b5e8a17d38e4a2b1a9333de44212338c7c81f2a4d90e5f7cd"
+    },
+    "payload/KOFXI-v06-QR-Order/live.cjs": {
+      "before": "3b76eee97ce7443462f0e0dc5a5fd3979fb16405f63d13713b3022a839cac060",
+      "after": "ad74c47b29c249798b0541579cf4c25465a1bc09b59bdac6cc93fff03261160f"
+    },
+    "payload/KOFXI-v06-QR-Order/manifest.json": {
+      "before": "3fe6dc80ab3b9bc68e57d8a5f9bca42da468a3b74445812cb894626e8b3d0d9b",
+      "after": "e6c147b15f9dbae6dac8d61030d038f91e5fda3f1a818822ccb23aadb1286356"
+    },
+    "payload/KOFXI-v06-QR-Order/pad60-v1/qr-edition.cjs": {
+      "before": "313129ac637b131672626bcb33cbee60ac695c51a1e3ba76a46e6f38e32cc03e",
+      "after": "1b0bfcf700b6a16b68162bc148b52a20f06018fbe513e28a5bfbdd122776b817"
+    },
+    "payload/KOFXI-v06-QR-Order/runtime/pcsx2-qt.exe": {
+      "before": "de66e1d1716ea95c016d0b4d61c3b0214052221e29db038612dc6ec17b06ba25",
+      "after": "dc7353a3598d0fa9202d80ea702ad88e231398f2698ea4ff54212b28f36191fa"
+    }
+  },
+  "source": "1d7c81adfa99fee59e7f9862d969be0147156c885a9ea32d3af532f4326edf23",
+  "unit": 404
+}

@@ -1,0 +1,17 @@
+{
+  "labels": {
+    "pre": 3825664,
+    "pre_done": 3825792,
+    "post": 3825828,
+    "post_done": 3826064,
+    "gate": 3826108,
+    "gate_wait": 3826136,
+    "gate_run": 3826172,
+    "logical": 3826256,
+    "logical_exit": 3826340,
+    "consume": 3826364,
+    "consume_done": 3826468,
+    "fighter_done": 3826492,
+    "graphics": 3826540
+  }
+}

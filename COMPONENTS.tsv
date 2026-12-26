@@ -1,0 +1,74 @@
+File	SHA256	Source_or_supply
+Setup.exe	98144f4b9b9b50297e384edb6236c6a66dd61343c0c70eaa9e6544695fa31d30	Source-Launcher / Install.in.cs, Find5.cs, gui, compile.ps1
+payload/Engine/node.exe	14319838b3f355e0398c13569a90270bce4fc68f25189f58c59b03dadae0e6d5	External Node.js 26.13.0 / NODE-LICENSE.rtf
+payload/KOF XI Direct Menu.exe	1f2fbc9060f1f4af670dbb44daae5e4e6e2db6f9be2c03c33d12289bf3fe039c	Source-Launcher / gui, compile.ps1
+payload/KOFXI-v06-QR-Order/runtime/Qt6Core.dll	997cdaecad5acefea2363910eaf2c7b045dcb1ee07125ac0811cfb33dba3f23b	Source-Deps / qtbase-everywhere-src-6.9.0/src/corelib/kernel/qcoreapplication.cpp / dep-11.cmd / dep-11.cmd + Source-Launcher rights/dll7.cjs (dll7.tsv)
+payload/KOFXI-v06-QR-Order/runtime/Qt6Gui.dll	8b2a3be517ecbd52b5541c0e89557096fb56666caf3411276052904c7e001145	Source-Deps / qtbase-everywhere-src-6.9.0/src/gui/kernel/qguiapplication.cpp / dep-11.cmd / dep-11.cmd + Source-Launcher rights/dll7.cjs (dll7.tsv)
+payload/KOFXI-v06-QR-Order/runtime/Qt6Network.dll	41045e7542a61a3b52104ba682cde7e718a1ba958250d2a0a3e48aab400eddb6	Source-Deps / qtbase-everywhere-src-6.9.0/src/network/access/qnetworkaccessmanager.cpp / dep-11.cmd / dep-11.cmd + Source-Launcher rights/dll7.cjs (dll7.tsv)
+payload/KOFXI-v06-QR-Order/runtime/Qt6Svg.dll	c9d76c0218077640370bdfaeaf586fdbce823aab0d7669fd2a11e114227c6325	Source-Deps / qtsvg-everywhere-src-6.9.0/src/svg/qsvgrenderer.cpp / dep-12.cmd / dep-12.cmd + Source-Launcher rights/dll7.cjs (dll7.tsv)
+payload/KOFXI-v06-QR-Order/runtime/Qt6Widgets.dll	d7e0e5c39065e348efe009c0e87ce2971152e149c259754b0d27641aeb939be1	Source-Deps / qtbase-everywhere-src-6.9.0/src/widgets/kernel/qapplication.cpp / dep-11.cmd / dep-11.cmd + Source-Launcher rights/dll7.cjs (dll7.tsv)
+payload/KOFXI-v06-QR-Order/runtime/QtPlugins/generic/qtuiotouchplugin.dll	2d78e2521b6d803356103998a8dece1f51715b8fff7223953e10298fbe414fc5	Source-Deps / qtbase-everywhere-src-6.9.0/src/plugins/generic/tuiotouch/main.cpp / dep-11.cmd
+payload/KOFXI-v06-QR-Order/runtime/QtPlugins/iconengines/qsvgicon.dll	f307135590319ad8c2377ab39b3ae326f993b927dcdb90235873f1aa1b42496d	Source-Deps / qtsvg-everywhere-src-6.9.0/src/plugins/iconengines/svgiconengine/main.cpp / dep-12.cmd
+payload/KOFXI-v06-QR-Order/runtime/QtPlugins/imageformats/qgif.dll	dd663a32629f8d10bf28043dea744f0cc877e2c62e7d88a17fdc9e5c185f78c7	Source-Deps / qtbase-everywhere-src-6.9.0/src/plugins/imageformats/gif/main.cpp / dep-11.cmd
+payload/KOFXI-v06-QR-Order/runtime/QtPlugins/imageformats/qicns.dll	e3f0ceaac16e4d905670c478bd18740a96d0f987aec8b42ba5c819ab978794d2	Source-Deps / qtimageformats-everywhere-src-6.9.0/src/plugins/imageformats/icns/main.cpp / dep-13.cmd
+payload/KOFXI-v06-QR-Order/runtime/QtPlugins/imageformats/qico.dll	58f158b60562bd8e407f8473cf94d8e9b603f4b43cb9077b5fb961f213b51115	Source-Deps / qtbase-everywhere-src-6.9.0/src/plugins/imageformats/ico/main.cpp / dep-11.cmd
+payload/KOFXI-v06-QR-Order/runtime/QtPlugins/imageformats/qjpeg.dll	b360595c9b8d22281a74f321b56f7571840ee8198b912f000dad53ab64c0bb05	Source-Deps / qtbase-everywhere-src-6.9.0/src/plugins/imageformats/jpeg/main.cpp / dep-11.cmd
+payload/KOFXI-v06-QR-Order/runtime/QtPlugins/imageformats/qsvg.dll	77761a11ac7d270376ca7dbcde058e301aa9369c5583881d5164d9e5e2ac0a19	Source-Deps / qtsvg-everywhere-src-6.9.0/src/plugins/imageformats/svg/main.cpp / dep-12.cmd
+payload/KOFXI-v06-QR-Order/runtime/QtPlugins/imageformats/qtga.dll	806a7efde5915e49a658dba694792812a0d22a6236eb31fc0c3f96be6e395dce	Source-Deps / qtimageformats-everywhere-src-6.9.0/src/plugins/imageformats/tga/main.cpp / dep-13.cmd
+payload/KOFXI-v06-QR-Order/runtime/QtPlugins/imageformats/qtiff.dll	4ab8dc87de229a396f8f7e8051da89252e16a84967b42e097491aa87cf2d5bb8	Source-Deps / qtimageformats-everywhere-src-6.9.0/src/plugins/imageformats/tiff/main.cpp / dep-13.cmd / dep-13.cmd + Source-Launcher rights/dll7.cjs (dll7.tsv)
+payload/KOFXI-v06-QR-Order/runtime/QtPlugins/imageformats/qwbmp.dll	377454b90a9c1814dc40d54137ae631accd73564319eda15010ed382c910632f	Source-Deps / qtimageformats-everywhere-src-6.9.0/src/plugins/imageformats/wbmp/main.cpp / dep-13.cmd
+payload/KOFXI-v06-QR-Order/runtime/QtPlugins/imageformats/qwebp.dll	cacff1d2c10e4e2f5ff9dab455af68e976ae96e1ba25cf09d188f6fd3e050e7b	Source-Deps / qtimageformats-everywhere-src-6.9.0/src/plugins/imageformats/webp/main.cpp / dep-13.cmd
+payload/KOFXI-v06-QR-Order/runtime/QtPlugins/networkinformation/qnetworklistmanager.dll	4a93853f0135e64976905a45cc284710e05a5d2ca6ca7cc33575ea6fc58a095a	Source-Deps / qtbase-everywhere-src-6.9.0/src/plugins/networkinformation/networklistmanager/qnetworklistmanagernetworkinformationbackend.cpp / dep-11.cmd
+payload/KOFXI-v06-QR-Order/runtime/QtPlugins/platforms/qwindows.dll	729b2cef4642c41c6b2e209fc288eee4f01d1e4b2afbc7817195f18bf6c0d139	Source-Deps / qtbase-everywhere-src-6.9.0/src/plugins/platforms/windows/main.cpp / dep-11.cmd
+payload/KOFXI-v06-QR-Order/runtime/QtPlugins/styles/qmodernwindowsstyle.dll	a4e95daf8fb19bf5b23263316af989d54db67736655944d9b05e955a49bc4ca0	Source-Deps / qtbase-everywhere-src-6.9.0/src/plugins/styles/modernwindows/main.cpp / dep-11.cmd
+payload/KOFXI-v06-QR-Order/runtime/QtPlugins/tls/qcertonlybackend.dll	758d0ea97a4f0b4d52c385d399927c5b628e46470b299fc650003e1846f84f16	Source-Deps / qtbase-everywhere-src-6.9.0/src/plugins/tls/certonly/qtlsbackend_cert.cpp / dep-11.cmd
+payload/KOFXI-v06-QR-Order/runtime/QtPlugins/tls/qschannelbackend.dll	15e002f5d452c5b7460c0fa9b23516f339d9391748a8edc06434294281451112	Source-Deps / qtbase-everywhere-src-6.9.0/src/plugins/tls/schannel/qtls_schannel.cpp / dep-11.cmd
+payload/KOFXI-v06-QR-Order/runtime/SDL3.dll	d5424c69c53217cf948ad4aeba3828458fbe1ca954bf52778349c01600cdc2ff	Source-Deps family / SDL3 / sdk-recipe / dep-10.cmd + Source-Launcher rights/dll7.cjs (dll7.tsv)
+payload/KOFXI-v06-QR-Order/runtime/freetype.dll	5a81cc8548d26f25e2d49cfa82d42cd11931bfb6dd4198f3de16b10ef0bd23f2	Source-Deps family / freetype / sdk-recipe
+payload/KOFXI-v06-QR-Order/runtime/harfbuzz.dll	cc600c6fc5f839516fd1c1e5c0631b1be69608b02a00960012e25b2ea8b37deb	Source-Deps family / harfbuzz / sdk-recipe
+payload/KOFXI-v06-QR-Order/runtime/jpeg62.dll	aaf300894886e44c40604c7a6b4f1e2fba1064b53affeec1764fea5bf098356c	Source-Deps family / libjpeg-turbo / sdk-recipe
+payload/KOFXI-v06-QR-Order/runtime/kddockwidgets-qt6.dll	ca50c64806858977d6165c42a109f842b56576ce13773d90597b5ccc6e955087	Source-Deps family / KDDockWidgets / sdk-recipe
+payload/KOFXI-v06-QR-Order/runtime/libpng16.dll	80f806e3481738ae8ba3d817d3e2d806f57d26891b3cb3b4aa5621d08fbf7af7	Source-Deps family / libpng / sdk-recipe
+payload/KOFXI-v06-QR-Order/runtime/libsharpyuv.dll	2c71cd215f8e3bafc43248f88c54c128b918514e51bd6dd0fcb148cb200dbd01	Source-Deps family / libwebp / sdk-recipe
+payload/KOFXI-v06-QR-Order/runtime/libwebp.dll	93bbd3fdd29dbca704398fb9fb353970270e52d3242ba6b8acbe0784db0fbdce	Source-Deps family / libwebp / sdk-recipe
+payload/KOFXI-v06-QR-Order/runtime/libwebpdemux.dll	d72b67d73069fb4f6ba294799aa11d5dee96c78516b844d8d1ae226bc4c3fb79	Source-Deps family / libwebp / sdk-recipe
+payload/KOFXI-v06-QR-Order/runtime/libwebpmux.dll	e3807fde1a2c802b1f75927143559f9560d5e040ed8a54c3c7dae6380613e226	Source-Deps family / libwebp / sdk-recipe
+payload/KOFXI-v06-QR-Order/runtime/lz4.dll	5c9cd227c986fb550228b268030c9990860eecc84e762727bc18e1ca7855db45	Source-Deps family / lz4 / sdk-recipe
+payload/KOFXI-v06-QR-Order/runtime/msvcp140.dll	0f885b509a685d2bbfa652fed26b5fb31d88fbdab0a978c641d1c7b8aa460aa9	External Microsoft.VC143.CRT 14.44.35211.0 / launcher/crt.json
+payload/KOFXI-v06-QR-Order/runtime/msvcp140_1.dll	bfad5aef4c63a669e3c140655cdfdf395b6c979b400a447bd5dcb65ed8826c3d	External Microsoft.VC143.CRT 14.44.35211.0 / launcher/crt.json
+payload/KOFXI-v06-QR-Order/runtime/msvcp140_2.dll	3ea06f0ee098b4823cb79599df3780e7f23cce52c19aac31d2a0d47efe33a5e9	External Microsoft.VC143.CRT 14.44.35211.0 / launcher/crt.json
+payload/KOFXI-v06-QR-Order/runtime/pcsx2-qt.exe	dc7353a3598d0fa9202d80ea702ad88e231398f2698ea4ff54212b28f36191fa	Source-Core / core/recipe.json, core/LINKS.json
+payload/KOFXI-v06-QR-Order/runtime/plutosvg.dll	78ddeee52934e6516522831fad3225ce22d1fb41cc227288044ddcdbd2952e71	Source-Deps family / plutosvg / sdk-recipe
+payload/KOFXI-v06-QR-Order/runtime/plutovg.dll	6491f8e69f5e611b32e206db2718033f34322356bbc811f06ece67ba009f6a6c	Source-Deps family / plutovg / sdk-recipe
+payload/KOFXI-v06-QR-Order/runtime/shaderc_shared.dll	e0908831c4ce1235ebea2074cfdff8afdd13628ec1a8c815549a0b6be0e037a4	Source-Deps family / shaderc / sdk-recipe
+payload/KOFXI-v06-QR-Order/runtime/vcruntime140.dll	d5e4d9a3e835fa679450145d6a7d94e36573a509317111904d9b3712c30d9066	External Microsoft.VC143.CRT 14.44.35211.0 / launcher/crt.json
+payload/KOFXI-v06-QR-Order/runtime/vcruntime140_1.dll	1f2d41c4aa5db0bc33ebf7b66d72943a817d7ce6cbe880502a9403823633093f	External Microsoft.VC143.CRT 14.44.35211.0 / launcher/crt.json
+payload/KOFXI-v06-QR-Order/runtime/zlib1.dll	00b26eed5935d5ccebdefc91e39c9842cc7b0dc5339ac9b5879c4a17743b1e03	Source-Deps family / zlib / sdk-recipe
+payload/KOFXI-v06-QR-Order/runtime/zstd.dll	f339e8d08b24b3ddd62c45c62be6f54efd4fa7679aae7a5869041f8ee62f36dd	Source-Deps family / zstd / sdk-recipe
+payload/MenuBlend.dll	e451fe7151711dfe1c69295c425dc430aef800558959f52e80d679452eea13a4	Source-Launcher / MenuBlend.c
+payload/SDL2.dll	53e8fa7e9ed43c30bd650c39396f0d9d2067d2fff0b926c9433b75202592e4aa	External SDL2 2.32.10 / LICENSE-SDL2.txt
+payload/KXI-NOTICES.txt	f4cc4f7df266bfe41c281dc31d392d9b3d958b5085efd730e35cdca2bcda6d3e	Source-Launcher / launcher/app/KXI-NOTICES.txt
+QR-P086/BUNDLE-NOTICE.md	d83445e0b14a2381b00ba1a92734180c4eea398404812ca17dfafb515abbbe00	Independent QR-P086 / BUNDLE-NOTICE.md
+QR-P086/HOLD.md	0c06758d3c55c1b902406f5741ff451f0d9099eb2eaaebab5990ce92b176955e	Independent QR-P086 / BUNDLE-NOTICE.md
+QR-P086/INCLUDED.sha256	33fed23d81908f7a43ad1135bc23c7f02fc5f53a05b5f44725c3e7d5aecada69	Independent QR-P086 / BUNDLE-NOTICE.md
+QR-P086/PROVENANCE-KO.md	b98d11cafe0187177ae0010baf54068c0ed1a0a2eabc16b777f9eb95c4fc8c85	Independent QR-P086 / BUNDLE-NOTICE.md
+QR-P086/SHA256SUMS.txt	ef787d3250d210924db382a360b23c61379f4563527566badeeec848fbaeaa4e	Independent QR-P086 / BUNDLE-NOTICE.md
+QR-P086/VALIDATION.md	656ca7717a9abfcfd9a1b43ab4f116338670b6d27375ec5fc986e7b0b0701363	Independent QR-P086 / BUNDLE-NOTICE.md
+QR-P086/engine/CHARACTERS.md	3a702ad04226b65a6738a0ffa2b14a9f30d4f7073acd94611f1d046f2edb596e	Independent QR-P086 / BUNDLE-NOTICE.md
+QR-P086/engine/LICENSE	3da6ba89597fa89dc374ab9a77d249e6bacc5ecd76cfbb5b3165ae8e6d48036e	Independent QR-P086 / BUNDLE-NOTICE.md
+QR-P086/engine/LICENSE-ATG.txt	0e428b921cd347264baee245641fac3434c86172b69db05050f5f77a0c6d3b66	Independent QR-P086 / BUNDLE-NOTICE.md
+QR-P086/engine/LICENSE-MIT	888df62d787095248f51372646e7529e64209f46bc7926ff89fc0f3ed95a5624	Independent QR-P086 / BUNDLE-NOTICE.md
+QR-P086/engine/LICENSE-PS2NATIVE-MIT.txt	e1b41e544ac8e9b4812ef77e558815cb8251129b5b4473fa202cbcad18fe39bb	Independent QR-P086 / BUNDLE-NOTICE.md
+QR-P086/engine/NODE-LICENSE.rtf	ce9f44e0a2c664efcde2c18f1b89a433614afb6d5a7c3e9f5b36b5a25e6132eb	Independent QR-P086 / BUNDLE-NOTICE.md
+QR-P086/engine/NOTICE.md	84ad45022322bcf3a501438f568004da456b52329eeac02f6ab1092fd42e017e	Independent QR-P086 / BUNDLE-NOTICE.md
+QR-P086/engine/apply.cjs	bc2e5c4254bb81d212c4c222d19e4f6f21caae6a980d11f18bc7778a99c189a2	Independent QR-P086 / BUNDLE-NOTICE.md
+QR-P086/engine/atlas.cjs	da3ee8d9c77330a9d9ab5690ca14a42bad92bf855fd298dfbe4785b19024a1a4	Independent QR-P086 / BUNDLE-NOTICE.md
+QR-P086/engine/composite.cjs	ba72422967d64a1725004d6dcb61897a778b95a297694872baea4299267398f9	Independent QR-P086 / BUNDLE-NOTICE.md
+QR-P086/engine/encode.cjs	a100bad8e4a7b5313fa4f277a9968e0e5f8c4bf5297cbcdbb01fe29cd2a594a1	Independent QR-P086 / BUNDLE-NOTICE.md
+QR-P086/engine/io.cjs	3be7925ef0b51d6a1cca1e03901e43b63a9ee597b4531794418531a722f851cd	Independent QR-P086 / BUNDLE-NOTICE.md
+QR-P086/engine/mit-ops.cjs	6c860721e38eb19be754b74df38ee27d4b211a446880b35ce8b5dd86ed50d996	Independent QR-P086 / BUNDLE-NOTICE.md
+QR-P086/engine/origin.cjs	7da491260608317e74139604b80563a8242995b664a61a7a80d2408ed58a88bc	Independent QR-P086 / BUNDLE-NOTICE.md
+QR-P086/engine/recipe.cjs	171f0109da85b1da253adf2a5c41532da59f036199bd98249e3ee9a580191d5f	Independent QR-P086 / BUNDLE-NOTICE.md
+QR-P086/engine/recipe.json	805f3433ba7c27a800b1d20d8e274cd3431d43dd18de05c34d520e47b106e616	Independent QR-P086 / BUNDLE-NOTICE.md
+QR-P086/engine/selective.json	d809aeab6ad628b0954053b67f7971f218974f483f2a2cdcfdbb4eb6df9d4a5e	Independent QR-P086 / BUNDLE-NOTICE.md
+QR-P086/engine/vs-hooks.cjs	dc03fe7f40282b2b880fe97b6a300ee768da304a2f3b78c3c90d5731881e4cdf	Independent QR-P086 / BUNDLE-NOTICE.md

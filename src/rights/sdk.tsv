@@ -1,0 +1,15 @@
+Recipe	BuildOutput	CoreInput	Target	Records	SHA256
+dep-16.cmd	KDDockWidgets-2.2.3/build/lib/Release/kddockwidgets-qt6.lib	v05-baseline-replay/deps/lib/kddockwidgets-qt6.lib	kddockwidgets-qt6.dll	2425	d08bdf3e2430d2a3422c830ab2aaacf98cfa83354022e42c2e1abcbf89a53571
+dep-03.cmd	libjpeg-turbo-3.1.0/build/jpeg.lib	v05-baseline-replay/deps/lib/jpeg.lib	jpeg62.dll	132	3c7913a8084b79023f3946bb4ee82705a3894b047dffa0803e1b6cbe06e582bf
+dep-09.cmd	libwebp-1.5.0/build/libwebp.lib	v05-baseline-replay/deps/lib/libwebp.lib	libwebp.dll	85	c1d20dbf249caf1dc28d893a1567e3c4287b0ab6c6ea38490f1074292e77b08b
+dep-07.cmd	freetype-2.13.3/build-with-hb/freetype.lib	v05-baseline-replay/deps/lib/freetype.lib	freetype.dll	220	19543154ec27ce383a0d457b5a57f18bce64647b46cb9c28ae0f76f8f5bfb598
+dep-10.cmd	SDL3-3.2.14/build/SDL3.lib	v05-baseline-replay/deps/lib/SDL3.lib	SDL3.dll	1211	0ff7a54ac705656a3843c6a0bad71ec054a84eaeb121fb35eb3e48182e803294
+dep-04.cmd	lz4/build-dir/lz4.lib	v05-baseline-replay/deps/lib/lz4.lib	lz4.dll	100	02810308a91a62571cb3cdb92c1841a7984cf891237a05f79843afe292522eb1
+dep-02.cmd	lpng1648/build/libpng16.lib	v05-baseline-replay/deps/lib/libpng16.lib	libpng16.dll	256	09205e482d53f558e878fe9d3aae374d7c2b0d54b5ac0da40acf0148b91634e7
+dep-01.cmd	zlib-1.3.1/build/zlib.lib	v05-baseline-replay/deps/lib/zlib.lib	zlib1.dll	86	61d618abbf90a5918201076fb335fd3793f5b81835e930f6e03ed78518485823
+dep-08.cmd	zstd-1.5.7/build/lib/zstd.lib	v05-baseline-replay/deps/lib/zstd.lib	zstd.dll	187	577232b3e2ec856202be79380130ea5a3dd34d711b3dbc271465672943618899
+dep-18.cmd	plutosvg-0.0.6/build/plutosvg.lib	v05-baseline-replay/deps/lib/plutosvg.lib	plutosvg.dll	11	274c36657bd7a4aec2f86cbd1e7e53262e8803cce0a0ff19cdd8bec74a200a0e
+dep-17.cmd	plutovg-0.0.13/build/plutovg.lib	v05-baseline-replay/deps/lib/plutovg.lib	plutovg.dll	193	ecda96d6c6e410ba705e57e68f36b99ec51bb13ba6c783835a77407da72ad40d
+dep-11.cmd	qtbase-everywhere-src-6.9.0/build/lib/Qt6Widgets.lib	v05-baseline-replay/deps/lib/Qt6Widgets.lib	Qt6Widgets.dll	8505	e70b832a5c68719695be82d88c76b15deced58516e71ea376a68aa6109a599a2
+dep-11.cmd	qtbase-everywhere-src-6.9.0/build/lib/Qt6Gui.lib	v05-baseline-replay/deps/lib/Qt6Gui.lib	Qt6Gui.dll	10132	b72b223ca87f9e056a717fa0aefbbd328be498959e31599686fe5addb29c050e
+dep-11.cmd	qtbase-everywhere-src-6.9.0/build/lib/Qt6Core.lib	v05-baseline-replay/deps/lib/Qt6Core.lib	Qt6Core.dll	8160	4ce060368a8108bbf73eb9de8edca7b7d84cfa3912f2667333bfcaf40fe9188c

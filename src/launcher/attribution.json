@@ -1,0 +1,54 @@
+[
+  {
+    "name": "Existing independent project MIT license",
+    "sha256": "888df62d787095248f51372646e7529e64209f46bc7926ff89fc0f3ed95a5624"
+  },
+  {
+    "name": "Chaos Compiler Collection | https://github.com/chaoticgd/ccc/blob/main/License.txt | MIT",
+    "sha256": "58e444d275c130a841743c431278a5cdc3a039d5a40b7527ac6983c6bdd40f5a"
+  },
+  {
+    "name": "SDL_GameControllerDB | https://github.com/gabomdq/SDL_GameControllerDB/blob/master/LICENSE",
+    "sha256": "97f35b302b361680ec1e891e95d2d52097bb95abff361434916d99dc1305f127"
+  },
+  {
+    "name": "Font Awesome Free 5.15.2 (font only) | https://github.com/FortAwesome/Font-Awesome/blob/5.15.2/LICENSE.txt",
+    "sha256": "e779748dfe75e84f974df3c7bc07f842011a100159158b0f1f49b2f2a5a515cb"
+  },
+  {
+    "name": "qtimageformats-everywhere-src-6.9.0/src/3rdparty/libtiff/COPYRIGHT",
+    "sha256": "8f859efd8916b7df374bd39dc9eeea9d53dbcf35e62fcf670d2b3b4c4d8f251a"
+  },
+  {
+    "name": "qtsvg-everywhere-src-6.9.0/src/svg/LICENSE.XSVG.txt",
+    "sha256": "c5c512493297ca632327dbc2bdadabf42ef79ed3b1273542ac53cc0a18007c58"
+  },
+  {
+    "name": "qtbase-everywhere-src-6.9.0/src/3rdparty/libpsl/PSL-LICENSE.txt",
+    "sha256": "9221c2f936159b8446d329249fb4c0f25be510f447383a0f13336ac7985668a3"
+  },
+  {
+    "name": "qtbase-everywhere-src-6.9.0/src/3rdparty/libpsl/src/LICENSE.chromium",
+    "sha256": "cc0cbfbfc29b0d31156ed78cf759b632004c6b1d6e22125e66ac51e26fec6218"
+  },
+  {
+    "name": "qtbase-everywhere-src-6.9.0/src/3rdparty/pcre2/LICENCE-SLJIT",
+    "sha256": "37c7a090fc61388430d63fc97bf8a22ffce92d3ca2249aac572cfaf411d3070f"
+  },
+  {
+    "name": "qtbase-everywhere-src-6.9.0/src/3rdparty/sha3/BRG_ENDIAN_LICENSE",
+    "sha256": "fbec333250b8cd75e1eac4d442762fddc444db557af7a931921652449f5e4df0"
+  },
+  {
+    "name": "qtbase-everywhere-src-6.9.0/src/3rdparty/sha3/CC0_LICENSE",
+    "sha256": "dfdb52abd51dac81d289e314964be541c23d353b1de9fc12f0b96849d60a72a6"
+  },
+  {
+    "name": "qtbase-everywhere-src-6.9.0/src/3rdparty/blake2/COPYING",
+    "sha256": "647ff7348273c8acf099f3837833ee6858248f8273d77c7db7c06c61fd8acb87"
+  },
+  {
+    "name": "qtbase-everywhere-src-6.9.0/src/3rdparty/VulkanMemoryAllocator/LICENSE.txt",
+    "sha256": "deda61fda1f67febebee5659a892c2a5abe50220aa9520f3efb748cbdb0d893b"
+  }
+]
