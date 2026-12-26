@@ -51,13 +51,15 @@ The launcher and installer use GPL-3.0-or-later for project-authored code. Exist
 
 RC3, pre-publication labels and `HOLD.md` in frozen files reflect build history. Publication does not imply additional permission from third parties.
 
-[Initial source 49c69d9ce339b7a70fe1c45a9fc8b3bebf7a3ee9](https://github.com/hjp7208/kofxi-online/commit/49c69d9ce339b7a70fe1c45a9fc8b3bebf7a3ee9) · [License map](https://github.com/hjp7208/kofxi-online/blob/main/LICENSE-MAP.md)
+[Initial source 49c69d9ce339b7a70fe1c45a9fc8b3bebf7a3ee9](https://github.com/hjp7208/kofxi-online/commit/49c69d9ce339b7a70fe1c45a9fc8b3bebf7a3ee9) · [License map](https://github.com/hjp7208/kofxi-online/blob/e07b0ded06cc858f5154ecc5d987b962d8dd4b5b/LICENSE-MAP.md)
 
-[SHA256SUMS.txt](https://github.com/hjp7208/kofxi-online/releases/download/v0.6.0-beta.1/SHA256SUMS.txt)
+[SHA256SUMS.txt](https://github.com/hjp7208/kofxi-online/releases/download/v0.6.0-beta.1/SHA256SUMS.txt) · SHA-256 `4e7d62ca3951438cce24eb313378cb296cb55cc951db8d187790347265b485d2`
 
 Current NETPLAY update · The launcher GUI and Setup were rebuilt. The core and QR kit are unchanged. Use the release source ZIPs and the packaging commit on the release page. The tag and its automatic source archive describe the initial release. The -KO guides remain multilingual.
 
 To reduce NETPLAY menu re-entry time, each window remembers only the last successful QR check in memory. The first check reads the full image. A changed file is checked again. Reuse requires the same path, size, volume, file ID, timestamps, attributes and USN. Without reliable markers the full check runs again. Reuse is not a new SHA-256 check. Setup and online session checks remain separate. Other filesystems were simulated only. Low-level changes may escape detection.
+
+[Current packaging e07b0ded06cc858f5154ecc5d987b962d8dd4b5b](https://github.com/hjp7208/kofxi-online/commit/e07b0ded06cc858f5154ecc5d987b962d8dd4b5b)
 
 [README-KO.md](https://github.com/hjp7208/kofxi-online/releases/download/v0.6.0-beta.1/README-KO.md) · [RELEASE-KO.md](https://github.com/hjp7208/kofxi-online/releases/download/v0.6.0-beta.1/RELEASE-KO.md)
 
@@ -112,13 +114,15 @@ CRT-TERMS.txt SHA-256 `4c46f4e8a20d5497e3c0100cdeda7f08cafa1b59f5e6949c431d59d0a
 
 保存された RC3 や公開前の表記、`HOLD.md` は作成当時の記録です。公開によって第三者から追加の許可を得たことにはなりません。
 
-[初回ソース 49c69d9ce339b7a70fe1c45a9fc8b3bebf7a3ee9](https://github.com/hjp7208/kofxi-online/commit/49c69d9ce339b7a70fe1c45a9fc8b3bebf7a3ee9) · [ライセンス一覧](https://github.com/hjp7208/kofxi-online/blob/main/LICENSE-MAP.md)
+[初回ソース 49c69d9ce339b7a70fe1c45a9fc8b3bebf7a3ee9](https://github.com/hjp7208/kofxi-online/commit/49c69d9ce339b7a70fe1c45a9fc8b3bebf7a3ee9) · [ライセンス一覧](https://github.com/hjp7208/kofxi-online/blob/e07b0ded06cc858f5154ecc5d987b962d8dd4b5b/LICENSE-MAP.md)
 
-[SHA256SUMS.txt](https://github.com/hjp7208/kofxi-online/releases/download/v0.6.0-beta.1/SHA256SUMS.txt)
+[SHA256SUMS.txt](https://github.com/hjp7208/kofxi-online/releases/download/v0.6.0-beta.1/SHA256SUMS.txt) · SHA-256 `4e7d62ca3951438cce24eb313378cb296cb55cc951db8d187790347265b485d2`
 
 NETPLAY 更新 · ランチャー GUI と Setup を再ビルドしました。コアと QR キットは変更していません。リリースのソース ZIP と掲載のパッケージ用コミットをご利用ください。タグと自動生成ソースは初回公開時のものです。-KO の案内も多言語です。
 
 NETPLAY メニューに再び入る際の待ち時間を減らすため、各ウィンドウで直近の成功した QR 検査だけをメモリに保持します。初回は全体を読み、変更時に再検査します。パス、サイズ、ボリューム、ファイル ID、時刻、属性、USN が一致する場合のみ再利用します。情報が不確かな場合は毎回全体を検査します。再利用時に SHA-256 を再計算することはありません。Setup とオンラインセッションの検査は別です。他のファイルシステムは模擬試験のみで、低レベルの変更は検出できない場合があります。
+
+[現行パッケージ e07b0ded06cc858f5154ecc5d987b962d8dd4b5b](https://github.com/hjp7208/kofxi-online/commit/e07b0ded06cc858f5154ecc5d987b962d8dd4b5b)
 
 [README-KO.md](https://github.com/hjp7208/kofxi-online/releases/download/v0.6.0-beta.1/README-KO.md) · [RELEASE-KO.md](https://github.com/hjp7208/kofxi-online/releases/download/v0.6.0-beta.1/RELEASE-KO.md)
 
@@ -173,13 +177,15 @@ CRT-TERMS.txt SHA-256 `4c46f4e8a20d5497e3c0100cdeda7f08cafa1b59f5e6949c431d59d0a
 
 存档中的 RC3、发布前标记及 `HOLD.md` 是制作时的记录。公开发布不代表获得第三方的额外许可。
 
-[首次发布源码 49c69d9ce339b7a70fe1c45a9fc8b3bebf7a3ee9](https://github.com/hjp7208/kofxi-online/commit/49c69d9ce339b7a70fe1c45a9fc8b3bebf7a3ee9) · [许可证一览](https://github.com/hjp7208/kofxi-online/blob/main/LICENSE-MAP.md)
+[首次发布源码 49c69d9ce339b7a70fe1c45a9fc8b3bebf7a3ee9](https://github.com/hjp7208/kofxi-online/commit/49c69d9ce339b7a70fe1c45a9fc8b3bebf7a3ee9) · [许可证一览](https://github.com/hjp7208/kofxi-online/blob/e07b0ded06cc858f5154ecc5d987b962d8dd4b5b/LICENSE-MAP.md)
 
-[SHA256SUMS.txt](https://github.com/hjp7208/kofxi-online/releases/download/v0.6.0-beta.1/SHA256SUMS.txt)
+[SHA256SUMS.txt](https://github.com/hjp7208/kofxi-online/releases/download/v0.6.0-beta.1/SHA256SUMS.txt) · SHA-256 `4e7d62ca3951438cce24eb313378cb296cb55cc951db8d187790347265b485d2`
 
 NETPLAY 更新 · 已重新构建启动器 GUI 和 Setup。核心与 QR 工具包未变。请使用发布页的源码 ZIP 和所列的打包提交。标签及自动生成的源码包对应首次发布。-KO 指南仍为多语言版本。
 
 为缩短重新进入 NETPLAY 菜单的等待时间，每个窗口仅在内存中保留最近一次成功的 QR 检查结果。首次读取整个镜像，文件变更后重新检查。仅当路径、大小、卷、文件 ID、时间戳、属性和 USN 一致时才复用。标记不可靠时每次完整检查。复用时不会重新计算 SHA-256。Setup 和在线会话仍单独检查。其他文件系统仅做了模拟测试，底层修改可能无法检测。
+
+[当前打包提交 e07b0ded06cc858f5154ecc5d987b962d8dd4b5b](https://github.com/hjp7208/kofxi-online/commit/e07b0ded06cc858f5154ecc5d987b962d8dd4b5b)
 
 [README-KO.md](https://github.com/hjp7208/kofxi-online/releases/download/v0.6.0-beta.1/README-KO.md) · [RELEASE-KO.md](https://github.com/hjp7208/kofxi-online/releases/download/v0.6.0-beta.1/RELEASE-KO.md)
 
@@ -234,12 +240,14 @@ CRT-TERMS.txt SHA-256 `4c46f4e8a20d5497e3c0100cdeda7f08cafa1b59f5e6949c431d59d0a
 
 동결 자료의 RC3와 게시 전 후보 표기, `HOLD.md`는 당시 제작 이력입니다. 게시 자체가 제삼자 권리자의 추가 허가를 뜻하지 않습니다.
 
-[최초 공개 소스 49c69d9ce339b7a70fe1c45a9fc8b3bebf7a3ee9](https://github.com/hjp7208/kofxi-online/commit/49c69d9ce339b7a70fe1c45a9fc8b3bebf7a3ee9) · [라이선스 지도](https://github.com/hjp7208/kofxi-online/blob/main/LICENSE-MAP.md)
+[최초 공개 소스 49c69d9ce339b7a70fe1c45a9fc8b3bebf7a3ee9](https://github.com/hjp7208/kofxi-online/commit/49c69d9ce339b7a70fe1c45a9fc8b3bebf7a3ee9) · [라이선스 지도](https://github.com/hjp7208/kofxi-online/blob/e07b0ded06cc858f5154ecc5d987b962d8dd4b5b/LICENSE-MAP.md)
 
-[SHA256SUMS.txt](https://github.com/hjp7208/kofxi-online/releases/download/v0.6.0-beta.1/SHA256SUMS.txt)
+[SHA256SUMS.txt](https://github.com/hjp7208/kofxi-online/releases/download/v0.6.0-beta.1/SHA256SUMS.txt) · SHA-256 `4e7d62ca3951438cce24eb313378cb296cb55cc951db8d187790347265b485d2`
 
 NETPLAY 업데이트 · 런처 GUI와 Setup을 다시 빌드했습니다. 코어와 QR 키트는 그대로입니다. 릴리스의 소스 ZIP과 해당 페이지의 패키징 커밋을 사용하세요. 태그와 자동 생성 소스는 최초 공개 시점 기준입니다. -KO 안내도 다국어로 제공합니다.
 
 NETPLAY 메뉴 재진입 대기를 줄이기 위해 창마다 직전 QR 검사 성공 결과 하나만 메모리에 보관합니다. 처음에는 전체 이미지를 읽고 파일이 바뀌면 다시 검사합니다. 경로·크기·볼륨·파일 ID·시각·속성·USN이 모두 같을 때만 재사용합니다. 표식이 불확실하면 매번 전체 검사합니다. 재사용 시 SHA-256을 새로 계산하지 않습니다. Setup과 온라인 세션은 별도로 검사합니다. 다른 파일시스템은 모의로만 확인했고 저수준 변경은 감지하지 못할 수 있습니다.
+
+[현행 패키징 e07b0ded06cc858f5154ecc5d987b962d8dd4b5b](https://github.com/hjp7208/kofxi-online/commit/e07b0ded06cc858f5154ecc5d987b962d8dd4b5b)
 
 [README-KO.md](https://github.com/hjp7208/kofxi-online/releases/download/v0.6.0-beta.1/README-KO.md) · [RELEASE-KO.md](https://github.com/hjp7208/kofxi-online/releases/download/v0.6.0-beta.1/RELEASE-KO.md)
