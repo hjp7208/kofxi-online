@@ -53,9 +53,11 @@ RC3, pre-publication labels and `HOLD.md` in frozen files reflect build history.
 
 [Binary source commit 49c69d9ce339b7a70fe1c45a9fc8b3bebf7a3ee9](https://github.com/hjp7208/kofxi-online/commit/49c69d9ce339b7a70fe1c45a9fc8b3bebf7a3ee9) · [License map](https://github.com/hjp7208/kofxi-online/blob/v0.6.0-beta.1/LICENSE-MAP.md)
 
-[SHA256SUMS.txt](https://github.com/hjp7208/kofxi-online/releases/download/v0.6.0-beta.1/SHA256SUMS.txt) · SHA-256 `b14c68d8eb819666faf6b119c99b355bcc9b5fbf904d72a889d94cd86b3aa9af`
+[SHA256SUMS.txt](https://github.com/hjp7208/kofxi-online/releases/download/v0.6.0-beta.1/SHA256SUMS.txt) · SHA-256 `afe0006c0407cefd29f3146eb093f8e168355f4ba18898964cb8ba685c982ad1`
 
-Korean reference files from the original release · [README-KO.md](https://github.com/hjp7208/kofxi-online/releases/download/v0.6.0-beta.1/README-KO.md) · [RELEASE-KO.md](https://github.com/hjp7208/kofxi-online/releases/download/v0.6.0-beta.1/RELEASE-KO.md)
+Both downloads below are multilingual. The filenames retain `-KO` to keep existing links working. The tagged `ASSET-HASHES.txt` records the first publication. Use the current `SHA256SUMS.txt` for these revised documents. The ZIPs, including the Korean documents inside them, are unchanged.
+
+[README-KO.md](https://github.com/hjp7208/kofxi-online/releases/download/v0.6.0-beta.1/README-KO.md) · [RELEASE-KO.md](https://github.com/hjp7208/kofxi-online/releases/download/v0.6.0-beta.1/RELEASE-KO.md)
 
 ---
 
@@ -110,9 +112,11 @@ CRT-TERMS.txt SHA-256 `4c46f4e8a20d5497e3c0100cdeda7f08cafa1b59f5e6949c431d59d0a
 
 [バイナリに対応するコミット 49c69d9ce339b7a70fe1c45a9fc8b3bebf7a3ee9](https://github.com/hjp7208/kofxi-online/commit/49c69d9ce339b7a70fe1c45a9fc8b3bebf7a3ee9) · [ライセンス一覧](https://github.com/hjp7208/kofxi-online/blob/v0.6.0-beta.1/LICENSE-MAP.md)
 
-[SHA256SUMS.txt](https://github.com/hjp7208/kofxi-online/releases/download/v0.6.0-beta.1/SHA256SUMS.txt) · SHA-256 `b14c68d8eb819666faf6b119c99b355bcc9b5fbf904d72a889d94cd86b3aa9af`
+[SHA256SUMS.txt](https://github.com/hjp7208/kofxi-online/releases/download/v0.6.0-beta.1/SHA256SUMS.txt) · SHA-256 `afe0006c0407cefd29f3146eb093f8e168355f4ba18898964cb8ba685c982ad1`
 
-公開時の参考資料（韓国語） · [README-KO.md](https://github.com/hjp7208/kofxi-online/releases/download/v0.6.0-beta.1/README-KO.md) · [RELEASE-KO.md](https://github.com/hjp7208/kofxi-online/releases/download/v0.6.0-beta.1/RELEASE-KO.md)
+下記の 2 文書はどちらも多言語版です。既存のリンクを維持するためファイル名の `-KO` は残しています。タグ内の `ASSET-HASHES.txt` は初回公開時の記録です。改訂した文書の照合には現行の `SHA256SUMS.txt` を使用してください。ZIP とその中の韓国語文書に変更はありません。
+
+[README-KO.md](https://github.com/hjp7208/kofxi-online/releases/download/v0.6.0-beta.1/README-KO.md) · [RELEASE-KO.md](https://github.com/hjp7208/kofxi-online/releases/download/v0.6.0-beta.1/RELEASE-KO.md)
 
 ---
 
@@ -167,9 +171,11 @@ CRT-TERMS.txt SHA-256 `4c46f4e8a20d5497e3c0100cdeda7f08cafa1b59f5e6949c431d59d0a
 
 [二进制文件对应的提交 49c69d9ce339b7a70fe1c45a9fc8b3bebf7a3ee9](https://github.com/hjp7208/kofxi-online/commit/49c69d9ce339b7a70fe1c45a9fc8b3bebf7a3ee9) · [许可证一览](https://github.com/hjp7208/kofxi-online/blob/v0.6.0-beta.1/LICENSE-MAP.md)
 
-[SHA256SUMS.txt](https://github.com/hjp7208/kofxi-online/releases/download/v0.6.0-beta.1/SHA256SUMS.txt) · SHA-256 `b14c68d8eb819666faf6b119c99b355bcc9b5fbf904d72a889d94cd86b3aa9af`
+[SHA256SUMS.txt](https://github.com/hjp7208/kofxi-online/releases/download/v0.6.0-beta.1/SHA256SUMS.txt) · SHA-256 `afe0006c0407cefd29f3146eb093f8e168355f4ba18898964cb8ba685c982ad1`
 
-发布时的参考资料（韩文） · [README-KO.md](https://github.com/hjp7208/kofxi-online/releases/download/v0.6.0-beta.1/README-KO.md) · [RELEASE-KO.md](https://github.com/hjp7208/kofxi-online/releases/download/v0.6.0-beta.1/RELEASE-KO.md)
+下方两份文档均为多语言版本。为兼容原有链接，文件名保留 `-KO`。标签中的 `ASSET-HASHES.txt` 记录首次发布时的文件。请使用当前的 `SHA256SUMS.txt` 核对修订后的文档。ZIP 及其内部的韩文文档均未更改。
+
+[README-KO.md](https://github.com/hjp7208/kofxi-online/releases/download/v0.6.0-beta.1/README-KO.md) · [RELEASE-KO.md](https://github.com/hjp7208/kofxi-online/releases/download/v0.6.0-beta.1/RELEASE-KO.md)
 
 ---
 
@@ -224,6 +230,8 @@ CRT-TERMS.txt SHA-256 `4c46f4e8a20d5497e3c0100cdeda7f08cafa1b59f5e6949c431d59d0a
 
 [바이너리 대응 커밋 49c69d9ce339b7a70fe1c45a9fc8b3bebf7a3ee9](https://github.com/hjp7208/kofxi-online/commit/49c69d9ce339b7a70fe1c45a9fc8b3bebf7a3ee9) · [라이선스 지도](https://github.com/hjp7208/kofxi-online/blob/v0.6.0-beta.1/LICENSE-MAP.md)
 
-[SHA256SUMS.txt](https://github.com/hjp7208/kofxi-online/releases/download/v0.6.0-beta.1/SHA256SUMS.txt) · SHA-256 `b14c68d8eb819666faf6b119c99b355bcc9b5fbf904d72a889d94cd86b3aa9af`
+[SHA256SUMS.txt](https://github.com/hjp7208/kofxi-online/releases/download/v0.6.0-beta.1/SHA256SUMS.txt) · SHA-256 `afe0006c0407cefd29f3146eb093f8e168355f4ba18898964cb8ba685c982ad1`
 
-공개 당시 한국어 부속 자료 · [README-KO.md](https://github.com/hjp7208/kofxi-online/releases/download/v0.6.0-beta.1/README-KO.md) · [RELEASE-KO.md](https://github.com/hjp7208/kofxi-online/releases/download/v0.6.0-beta.1/RELEASE-KO.md)
+아래 두 문서는 모두 다국어판입니다. 기존 링크가 작동하도록 파일명의 `-KO`를 유지했습니다. 태그의 `ASSET-HASHES.txt`는 최초 게시 시점의 기록입니다. 개정 문서는 현재 `SHA256SUMS.txt`로 확인하세요. ZIP과 그 안의 한국어 문서는 그대로입니다.
+
+[README-KO.md](https://github.com/hjp7208/kofxi-online/releases/download/v0.6.0-beta.1/README-KO.md) · [RELEASE-KO.md](https://github.com/hjp7208/kofxi-online/releases/download/v0.6.0-beta.1/RELEASE-KO.md)
