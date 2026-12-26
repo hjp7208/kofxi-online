@@ -51,11 +51,13 @@ The launcher and installer use GPL-3.0-or-later for project-authored code. Exist
 
 RC3, pre-publication labels and `HOLD.md` in frozen files reflect build history. Publication does not imply additional permission from third parties.
 
-[Initial source 49c69d9ce339b7a70fe1c45a9fc8b3bebf7a3ee9](https://github.com/hjp7208/kofxi-online/commit/49c69d9ce339b7a70fe1c45a9fc8b3bebf7a3ee9) · [License map](https://github.com/hjp7208/kofxi-online/blob/main/LICENSE-MAP.md)
+[Initial source 49c69d9ce339b7a70fe1c45a9fc8b3bebf7a3ee9](https://github.com/hjp7208/kofxi-online/commit/49c69d9ce339b7a70fe1c45a9fc8b3bebf7a3ee9) · [License map](https://github.com/hjp7208/kofxi-online/blob/fc1adea5a9aeb94ca32a6a5e31b67aeb33e2cba4/LICENSE-MAP.md)
 
-[SHA256SUMS.txt](https://github.com/hjp7208/kofxi-online/releases/download/v0.6.0-beta.1/SHA256SUMS.txt)
+[SHA256SUMS.txt](https://github.com/hjp7208/kofxi-online/releases/download/v0.6.0-beta.1/SHA256SUMS.txt) · SHA-256 `76398b4ae6cefbc5d26a5d07eda117049e95e72e813fbcb9a78bc6315df3b66c`
 
 The two multilingual downloads retain `-KO` for link compatibility. Project guides in the ZIPs also use four languages. Original licenses and historical records keep their original language. The v0.6.0-beta.1 tag and its ASSET-HASHES.txt identify the initial publication. For the current documentation revision, use the updated SHA256SUMS.txt and the packaging commit linked on the release page. Only Setup was recompiled to pin the new QR manifest. The launcher GUI, core and patch engine are unchanged.
+
+[Current packaging fc1adea5a9aeb94ca32a6a5e31b67aeb33e2cba4](https://github.com/hjp7208/kofxi-online/commit/fc1adea5a9aeb94ca32a6a5e31b67aeb33e2cba4)
 
 [README-KO.md](https://github.com/hjp7208/kofxi-online/releases/download/v0.6.0-beta.1/README-KO.md) · [RELEASE-KO.md](https://github.com/hjp7208/kofxi-online/releases/download/v0.6.0-beta.1/RELEASE-KO.md)
 
@@ -110,11 +112,13 @@ CRT-TERMS.txt SHA-256 `4c46f4e8a20d5497e3c0100cdeda7f08cafa1b59f5e6949c431d59d0a
 
 保存された RC3 や公開前の表記、`HOLD.md` は作成当時の記録です。公開によって第三者から追加の許可を得たことにはなりません。
 
-[初回ソース 49c69d9ce339b7a70fe1c45a9fc8b3bebf7a3ee9](https://github.com/hjp7208/kofxi-online/commit/49c69d9ce339b7a70fe1c45a9fc8b3bebf7a3ee9) · [ライセンス一覧](https://github.com/hjp7208/kofxi-online/blob/main/LICENSE-MAP.md)
+[初回ソース 49c69d9ce339b7a70fe1c45a9fc8b3bebf7a3ee9](https://github.com/hjp7208/kofxi-online/commit/49c69d9ce339b7a70fe1c45a9fc8b3bebf7a3ee9) · [ライセンス一覧](https://github.com/hjp7208/kofxi-online/blob/fc1adea5a9aeb94ca32a6a5e31b67aeb33e2cba4/LICENSE-MAP.md)
 
-[SHA256SUMS.txt](https://github.com/hjp7208/kofxi-online/releases/download/v0.6.0-beta.1/SHA256SUMS.txt)
+[SHA256SUMS.txt](https://github.com/hjp7208/kofxi-online/releases/download/v0.6.0-beta.1/SHA256SUMS.txt) · SHA-256 `76398b4ae6cefbc5d26a5d07eda117049e95e72e813fbcb9a78bc6315df3b66c`
 
 多言語版の2文書はリンク互換のため `-KO` を維持します。ZIP 内のプロジェクト手引きも4言語です。ライセンス原文と履歴は原語を保持します。v0.6.0-beta.1 タグと当時の ASSET-HASHES.txt は初回公開の記録です。現行版は最新 SHA256SUMS.txt とリリース画面に記載の梱包コミットで確認してください。新しい QR 一覧の固定のため Setup のみ再コンパイルし、ランチャー GUI、コア、適用エンジンは変更していません。
+
+[現行パッケージ fc1adea5a9aeb94ca32a6a5e31b67aeb33e2cba4](https://github.com/hjp7208/kofxi-online/commit/fc1adea5a9aeb94ca32a6a5e31b67aeb33e2cba4)
 
 [README-KO.md](https://github.com/hjp7208/kofxi-online/releases/download/v0.6.0-beta.1/README-KO.md) · [RELEASE-KO.md](https://github.com/hjp7208/kofxi-online/releases/download/v0.6.0-beta.1/RELEASE-KO.md)
 
@@ -169,11 +173,13 @@ CRT-TERMS.txt SHA-256 `4c46f4e8a20d5497e3c0100cdeda7f08cafa1b59f5e6949c431d59d0a
 
 存档中的 RC3、发布前标记及 `HOLD.md` 是制作时的记录。公开发布不代表获得第三方的额外许可。
 
-[首次发布源码 49c69d9ce339b7a70fe1c45a9fc8b3bebf7a3ee9](https://github.com/hjp7208/kofxi-online/commit/49c69d9ce339b7a70fe1c45a9fc8b3bebf7a3ee9) · [许可证一览](https://github.com/hjp7208/kofxi-online/blob/main/LICENSE-MAP.md)
+[首次发布源码 49c69d9ce339b7a70fe1c45a9fc8b3bebf7a3ee9](https://github.com/hjp7208/kofxi-online/commit/49c69d9ce339b7a70fe1c45a9fc8b3bebf7a3ee9) · [许可证一览](https://github.com/hjp7208/kofxi-online/blob/fc1adea5a9aeb94ca32a6a5e31b67aeb33e2cba4/LICENSE-MAP.md)
 
-[SHA256SUMS.txt](https://github.com/hjp7208/kofxi-online/releases/download/v0.6.0-beta.1/SHA256SUMS.txt)
+[SHA256SUMS.txt](https://github.com/hjp7208/kofxi-online/releases/download/v0.6.0-beta.1/SHA256SUMS.txt) · SHA-256 `76398b4ae6cefbc5d26a5d07eda117049e95e72e813fbcb9a78bc6315df3b66c`
 
 两份多语言文档保留 `-KO` 以兼容原链接。ZIP 内的项目指南也提供四种语言。原始许可及历史记录保持原文。v0.6.0-beta.1 标签及其中的 ASSET-HASHES.txt 记录首次发布。当前文档修订请使用最新 SHA256SUMS.txt 和发布页列出的打包提交。仅为固定新 QR 清单重新编译了 Setup，启动器 GUI、核心和补丁引擎不变。
+
+[当前打包提交 fc1adea5a9aeb94ca32a6a5e31b67aeb33e2cba4](https://github.com/hjp7208/kofxi-online/commit/fc1adea5a9aeb94ca32a6a5e31b67aeb33e2cba4)
 
 [README-KO.md](https://github.com/hjp7208/kofxi-online/releases/download/v0.6.0-beta.1/README-KO.md) · [RELEASE-KO.md](https://github.com/hjp7208/kofxi-online/releases/download/v0.6.0-beta.1/RELEASE-KO.md)
 
@@ -228,10 +234,12 @@ CRT-TERMS.txt SHA-256 `4c46f4e8a20d5497e3c0100cdeda7f08cafa1b59f5e6949c431d59d0a
 
 동결 자료의 RC3와 게시 전 후보 표기, `HOLD.md`는 당시 제작 이력입니다. 게시 자체가 제삼자 권리자의 추가 허가를 뜻하지 않습니다.
 
-[최초 공개 소스 49c69d9ce339b7a70fe1c45a9fc8b3bebf7a3ee9](https://github.com/hjp7208/kofxi-online/commit/49c69d9ce339b7a70fe1c45a9fc8b3bebf7a3ee9) · [라이선스 지도](https://github.com/hjp7208/kofxi-online/blob/main/LICENSE-MAP.md)
+[최초 공개 소스 49c69d9ce339b7a70fe1c45a9fc8b3bebf7a3ee9](https://github.com/hjp7208/kofxi-online/commit/49c69d9ce339b7a70fe1c45a9fc8b3bebf7a3ee9) · [라이선스 지도](https://github.com/hjp7208/kofxi-online/blob/fc1adea5a9aeb94ca32a6a5e31b67aeb33e2cba4/LICENSE-MAP.md)
 
-[SHA256SUMS.txt](https://github.com/hjp7208/kofxi-online/releases/download/v0.6.0-beta.1/SHA256SUMS.txt)
+[SHA256SUMS.txt](https://github.com/hjp7208/kofxi-online/releases/download/v0.6.0-beta.1/SHA256SUMS.txt) · SHA-256 `76398b4ae6cefbc5d26a5d07eda117049e95e72e813fbcb9a78bc6315df3b66c`
 
 두 다국어 문서는 기존 링크를 위해 `-KO`를 유지합니다. ZIP 안의 프로젝트 안내도 네 언어이며 라이선스 원문과 이력은 원래 언어로 보존합니다. v0.6.0-beta.1 태그와 당시 ASSET-HASHES.txt는 최초 공개 기록입니다. 현재 문서 개정판은 새 SHA256SUMS.txt와 릴리스에 표시한 패키징 커밋으로 확인하세요. 새 QR 목록 고정을 위해 Setup만 다시 컴파일했습니다. 런처 GUI·코어·패치 엔진은 그대로입니다.
+
+[현행 패키징 fc1adea5a9aeb94ca32a6a5e31b67aeb33e2cba4](https://github.com/hjp7208/kofxi-online/commit/fc1adea5a9aeb94ca32a6a5e31b67aeb33e2cba4)
 
 [README-KO.md](https://github.com/hjp7208/kofxi-online/releases/download/v0.6.0-beta.1/README-KO.md) · [RELEASE-KO.md](https://github.com/hjp7208/kofxi-online/releases/download/v0.6.0-beta.1/RELEASE-KO.md)
