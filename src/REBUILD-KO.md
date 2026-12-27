@@ -39,7 +39,7 @@ For this distribution the project selected LGPL 3 under permitted later-version 
 [QR-P086.zip](https://github.com/hjp7208/kofxi-online/releases/download/v0.6.0-beta.1/QR-P086.zip) · [CRT-TERMS.txt](https://github.com/hjp7208/kofxi-online/releases/download/v0.6.0-beta.1/CRT-TERMS.txt) · [SHA256SUMS.txt](https://github.com/hjp7208/kofxi-online/releases/download/v0.6.0-beta.1/SHA256SUMS.txt)
 
 - QR-P086/SHA256SUMS.txt SHA-256 5772df6529888c9f10f6d37f4a36d7b68c89c7cef2686ff68caee0e42602ee98
-- Play/Setup.exe SHA-256 219ed60bd6a54314261dfdf8bbcf12a8f7fabb596b334b8051a7cea09378a3cb
+- Play/Setup.exe SHA-256 2e318fc50846861ac882f43d6c4d94148a656515f84a9ad771d8a6a1b8b7f00f
 - Engine/node.exe (26.13.0 x64) SHA-256 14319838b3f355e0398c13569a90270bce4fc68f25189f58c59b03dadae0e6d5
 - pcsx2-qt.exe SHA-256 dc7353a3598d0fa9202d80ea702ad88e231398f2698ea4ff54212b28f36191fa
 
@@ -82,7 +82,7 @@ powershell.exe -NoProfile -ExecutionPolicy RemoteSigned -File compile.ps1 NEW_OU
 [QR-P086.zip](https://github.com/hjp7208/kofxi-online/releases/download/v0.6.0-beta.1/QR-P086.zip) · [CRT-TERMS.txt](https://github.com/hjp7208/kofxi-online/releases/download/v0.6.0-beta.1/CRT-TERMS.txt) · [SHA256SUMS.txt](https://github.com/hjp7208/kofxi-online/releases/download/v0.6.0-beta.1/SHA256SUMS.txt)
 
 - QR-P086/SHA256SUMS.txt SHA-256 5772df6529888c9f10f6d37f4a36d7b68c89c7cef2686ff68caee0e42602ee98
-- Play/Setup.exe SHA-256 219ed60bd6a54314261dfdf8bbcf12a8f7fabb596b334b8051a7cea09378a3cb
+- Play/Setup.exe SHA-256 2e318fc50846861ac882f43d6c4d94148a656515f84a9ad771d8a6a1b8b7f00f
 - Engine/node.exe (26.13.0 x64) SHA-256 14319838b3f355e0398c13569a90270bce4fc68f25189f58c59b03dadae0e6d5
 - pcsx2-qt.exe SHA-256 dc7353a3598d0fa9202d80ea702ad88e231398f2698ea4ff54212b28f36191fa
 
@@ -125,7 +125,7 @@ powershell.exe -NoProfile -ExecutionPolicy RemoteSigned -File compile.ps1 NEW_OU
 [QR-P086.zip](https://github.com/hjp7208/kofxi-online/releases/download/v0.6.0-beta.1/QR-P086.zip) · [CRT-TERMS.txt](https://github.com/hjp7208/kofxi-online/releases/download/v0.6.0-beta.1/CRT-TERMS.txt) · [SHA256SUMS.txt](https://github.com/hjp7208/kofxi-online/releases/download/v0.6.0-beta.1/SHA256SUMS.txt)
 
 - QR-P086/SHA256SUMS.txt SHA-256 5772df6529888c9f10f6d37f4a36d7b68c89c7cef2686ff68caee0e42602ee98
-- Play/Setup.exe SHA-256 219ed60bd6a54314261dfdf8bbcf12a8f7fabb596b334b8051a7cea09378a3cb
+- Play/Setup.exe SHA-256 2e318fc50846861ac882f43d6c4d94148a656515f84a9ad771d8a6a1b8b7f00f
 - Engine/node.exe (26.13.0 x64) SHA-256 14319838b3f355e0398c13569a90270bce4fc68f25189f58c59b03dadae0e6d5
 - pcsx2-qt.exe SHA-256 dc7353a3598d0fa9202d80ea702ad88e231398f2698ea4ff54212b28f36191fa
 
@@ -168,7 +168,7 @@ powershell.exe -NoProfile -ExecutionPolicy RemoteSigned -File compile.ps1 NEW_OU
 [QR-P086.zip](https://github.com/hjp7208/kofxi-online/releases/download/v0.6.0-beta.1/QR-P086.zip) · [CRT-TERMS.txt](https://github.com/hjp7208/kofxi-online/releases/download/v0.6.0-beta.1/CRT-TERMS.txt) · [SHA256SUMS.txt](https://github.com/hjp7208/kofxi-online/releases/download/v0.6.0-beta.1/SHA256SUMS.txt)
 
 - QR-P086/SHA256SUMS.txt SHA-256 5772df6529888c9f10f6d37f4a36d7b68c89c7cef2686ff68caee0e42602ee98
-- Play/Setup.exe SHA-256 219ed60bd6a54314261dfdf8bbcf12a8f7fabb596b334b8051a7cea09378a3cb
+- Play/Setup.exe SHA-256 2e318fc50846861ac882f43d6c4d94148a656515f84a9ad771d8a6a1b8b7f00f
 - Engine/node.exe (26.13.0 x64) SHA-256 14319838b3f355e0398c13569a90270bce4fc68f25189f58c59b03dadae0e6d5
 - pcsx2-qt.exe SHA-256 dc7353a3598d0fa9202d80ea702ad88e231398f2698ea4ff54212b28f36191fa
 

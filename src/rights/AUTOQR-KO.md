@@ -55,6 +55,10 @@ RC3, pre-publication labels and `HOLD.md` in frozen files reflect build history.
 
 [SHA256SUMS.txt](https://github.com/hjp7208/kofxi-online/releases/download/v0.6.0-beta.1/SHA256SUMS.txt)
 
+**Local diagnostics update** · Close the game and launcher, extract the new ZIP separately, run Setup and choose the update option for your existing installation. The update keeps settings and game paths. The GUI now saves a local cancellation summary in `Diagnostics` only when the final report is missing. Unknown values stay null. A late report can coexist with the summary and takes priority. Writing can fail. No personal paths, invitation codes, input data or images are collected by these diagnostics.
+
+Texture errors now record the SDL call, menu, slot, resource counters, thread and up to 24 managed stack frames, with at most 4 logging attempts per application domain. No per-frame disk logging. Rendering order is unchanged. This adds diagnostics only. The original error did not recur, and only a simulated fault verified logging. Testing covered a single-PC cancellation, simulated boundaries and an isolated update. No new full match or two-PC test.
+
 Current NETPLAY update · The launcher GUI and Setup were rebuilt. The core and QR kit are unchanged. Use the release source ZIPs and the packaging commit on the release page. The tag and its automatic source archive describe the initial release. The -KO guides remain multilingual.
 
 To reduce NETPLAY menu re-entry time, each window remembers only the last successful QR check in memory. The first check reads the full image. A changed file is checked again. Reuse requires the same path, size, volume, file ID, timestamps, attributes and USN. Without reliable markers the full check runs again. Reuse is not a new SHA-256 check. Setup and online session checks remain separate. Other filesystems were simulated only. Low-level changes may escape detection.
@@ -115,6 +119,10 @@ CRT-TERMS.txt SHA-256 `4c46f4e8a20d5497e3c0100cdeda7f08cafa1b59f5e6949c431d59d0a
 [初回ソース 49c69d9ce339b7a70fe1c45a9fc8b3bebf7a3ee9](https://github.com/hjp7208/kofxi-online/commit/49c69d9ce339b7a70fe1c45a9fc8b3bebf7a3ee9) · [ライセンス一覧](https://github.com/hjp7208/kofxi-online/blob/main/LICENSE-MAP.md)
 
 [SHA256SUMS.txt](https://github.com/hjp7208/kofxi-online/releases/download/v0.6.0-beta.1/SHA256SUMS.txt)
+
+**ローカル診断の更新** · ゲームとランチャーを終了し、新しい ZIP を別の場所に展開して Setup で既存のインストール先の更新を選んでください。設定とゲームのパスは保持されます。最終レポートがない場合に限り、キャンセルの要約をローカルの `Diagnostics` に保存します。未確認の値は null です。後から届いたレポートは要約と共存でき、優先されます。書き込みに失敗する場合があります。この診断は個人のパス、招待コード、入力データ、画像を収集しません。
+
+テクスチャエラー時は SDL 関数、メニュー、スロット、リソースのカウンター、スレッド、最大 24 フレームの管理スタックを記録します。記録の試行はアプリケーションドメインごとに最大 4 回です。毎フレームのディスク書き込みはなく、描画順序も変わりません。診断のみの追加で、原因の修正ではありません。元のエラーは再発せず、記録は模擬エラーでのみ確認しました。単一 PC でのキャンセル、境界条件の模擬試験、隔離環境での更新を確認し、試合完走や 2 台の PC での再試験は行っていません。
 
 NETPLAY 更新 · ランチャー GUI と Setup を再ビルドしました。コアと QR キットは変更していません。リリースのソース ZIP と掲載のパッケージ用コミットをご利用ください。タグと自動生成ソースは初回公開時のものです。-KO の案内も多言語です。
 
@@ -177,6 +185,10 @@ CRT-TERMS.txt SHA-256 `4c46f4e8a20d5497e3c0100cdeda7f08cafa1b59f5e6949c431d59d0a
 
 [SHA256SUMS.txt](https://github.com/hjp7208/kofxi-online/releases/download/v0.6.0-beta.1/SHA256SUMS.txt)
 
+**本地诊断更新** · 关闭游戏和启动器，将新 ZIP 解压到单独的文件夹，运行 Setup 并选择更新现有安装。更新保留设置和游戏路径。仅在缺少最终报告时，启动器才会在本地 `Diagnostics` 中保存取消摘要。未知值为 null。迟到的报告可与摘要共存，并优先使用。写入可能失败。这些诊断不收集个人路径、邀请码、输入数据或图像。
+
+发生纹理错误时记录 SDL 函数、菜单、槽位、资源计数、线程和最多 24 帧托管调用栈。每个应用程序域最多尝试记录 4 次。不会逐帧写入磁盘，渲染顺序不变。本次仅增加诊断，未修复原始错误。原始错误未再次出现，仅通过模拟故障验证了记录功能。已验证单机取消、模拟边界条件和隔离更新，未重新进行完整对战或双机测试。
+
 NETPLAY 更新 · 已重新构建启动器 GUI 和 Setup。核心与 QR 工具包未变。请使用发布页的源码 ZIP 和所列的打包提交。标签及自动生成的源码包对应首次发布。-KO 指南仍为多语言版本。
 
 为缩短重新进入 NETPLAY 菜单的等待时间，每个窗口仅在内存中保留最近一次成功的 QR 检查结果。首次读取整个镜像，文件变更后重新检查。仅当路径、大小、卷、文件 ID、时间戳、属性和 USN 一致时才复用。标记不可靠时每次完整检查。复用时不会重新计算 SHA-256。Setup 和在线会话仍单独检查。其他文件系统仅做了模拟测试，底层修改可能无法检测。
@@ -237,6 +249,10 @@ CRT-TERMS.txt SHA-256 `4c46f4e8a20d5497e3c0100cdeda7f08cafa1b59f5e6949c431d59d0a
 [최초 공개 소스 49c69d9ce339b7a70fe1c45a9fc8b3bebf7a3ee9](https://github.com/hjp7208/kofxi-online/commit/49c69d9ce339b7a70fe1c45a9fc8b3bebf7a3ee9) · [라이선스 지도](https://github.com/hjp7208/kofxi-online/blob/main/LICENSE-MAP.md)
 
 [SHA256SUMS.txt](https://github.com/hjp7208/kofxi-online/releases/download/v0.6.0-beta.1/SHA256SUMS.txt)
+
+**로컬 진단 업데이트** · 게임과 런처를 닫고 새 ZIP을 별도 폴더에 푼 뒤 Setup에서 기존 설치 폴더 업데이트를 선택하세요. 설정과 게임 경로는 유지됩니다. 최종 보고서가 없을 때만 로컬 `Diagnostics` 폴더에 취소 요약을 저장합니다. 미확인 값은 null로 남습니다. 뒤늦게 도착한 보고서는 요약과 함께 남을 수 있으며 보고서가 우선합니다. 쓰기가 실패할 수 있습니다. 이 진단은 개인 경로, 초대코드, 입력 데이터, 이미지를 수집하지 않습니다.
+
+텍스처 오류 시 SDL 함수명, 메뉴, 슬롯, 자원 카운터, 스레드, 관리형 호출 스택 최대 24프레임을 기록합니다. 애플리케이션 도메인당 최대 4회 기록을 시도합니다. 매 프레임 디스크에 쓰지 않으며 렌더링 순서도 그대로입니다. 이번 변경은 진단 추가에 한정됩니다. 원래 오류는 재발하지 않았고 합성 오류로만 기록을 확인해 원인은 미확정입니다. 단일 PC 취소와 모의 경계 조건, 격리 업데이트를 확인했습니다. 경기 완주와 두 PC 시험은 반복하지 않았습니다.
 
 NETPLAY 업데이트 · 런처 GUI와 Setup을 다시 빌드했습니다. 코어와 QR 키트는 그대로입니다. 릴리스의 소스 ZIP과 해당 페이지의 패키징 커밋을 사용하세요. 태그와 자동 생성 소스는 최초 공개 시점 기준입니다. -KO 안내도 다국어로 제공합니다.
 

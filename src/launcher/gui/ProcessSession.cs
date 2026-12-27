@@ -282,7 +282,11 @@ namespace KofXiOnline
 #endif
                         && !process.WaitForExit(100)) { }
                     if (!job.StopAndConfirm() || !process.WaitForExit(5000))
-                        return output.UnconfirmedStop();
+                        {
+                            var failure=output.UnconfirmedStop();
+                            if(cancellation.IsCancellationRequested)output.NoteCancellation(false);
+                            return failure;
+                        }
                     process.WaitForExit(); // Join the asynchronous stdout and stderr readers.
                     if (cancellation.IsCancellationRequested)
                         return output.Finish(Result(OnlineOutcome.Cancelled, null, "온라인 실행을 취소했습니다."), process.ExitCode);

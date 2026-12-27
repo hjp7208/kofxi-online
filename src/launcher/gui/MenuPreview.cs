@@ -276,7 +276,8 @@ internal sealed class MenuPreview : Form
             try
             {
                 gpu = new MenuRenderer();
-                gpu.Initialize(canvas.Handle,background,icon,MakeOverlay);
+                try { gpu.Initialize(canvas.Handle,background,icon,MakeOverlay); }
+                catch(Exception e) { RecordRender(e,"initialize"); throw; }
                 DoubleBuffered=false;
             }
             catch (Exception ex)
@@ -347,9 +348,20 @@ internal sealed class MenuPreview : Form
             g.DrawImage(overlay,new Rectangle(0,0,640,480),0,0,640,480,GraphicsUnit.Pixel,attributes);
         }
     }
+    readonly int renderUi=System.Threading.Thread.CurrentThread.ManagedThreadId;
+    void RecordRender(Exception e,string phase)
+    {
+        try {
+            var r=gpu;
+            if(r!=null)LocalDiagnostics.Render(e,currentTitleName??"MAIN",phase,selected,renderUi,
+                r.Generation,r.Revision,r.Issued,r.Released,
+                selected>=0 && selected<r.Slots.Length?r.Slots[selected]:-1,r.Changing);
+        } catch(Exception) {}
+    }
     void Present()
     {
-        gpu.Draw(background, selected, Pose(clock.ElapsedMilliseconds), ClientSize,Reveal);
+        try { gpu.Draw(background, selected, Pose(clock.ElapsedMilliseconds), ClientSize,Reveal); }
+        catch(Exception e) { RecordRender(e,gpu!=null && gpu.Changing>=0?"draw-during-refresh":validating?"draw-validating":"draw"); throw; }
     }
     Bitmap MakeOverlay(int selection)
     {
@@ -475,7 +487,10 @@ internal sealed class MenuPreview : Form
         }
         selected=focus;
         transitionStart=clock.ElapsedMilliseconds;
-        if(gpu!=null) gpu.RefreshOverlays(MakeOverlay);
+        if(gpu!=null) {
+            try { gpu.RefreshOverlays(MakeOverlay); }
+            catch(Exception e) { RecordRender(e,"switch"); throw; }
+        }
         canvas.Invalidate();
     }
     void Back(MenuCue cue=MenuCue.Cancel)

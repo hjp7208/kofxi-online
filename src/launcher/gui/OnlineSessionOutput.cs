@@ -20,6 +20,13 @@ namespace KofXiOnline
         private bool conflictingPaths;
         private volatile string errorKind;
         private string earliest;
+        private readonly LocalDiagnostics.Cancellation cancellationLog;
+        private volatile string lastEvent;
+        internal void NoteCancellation(bool confirmed) {
+            string path; bool conflict;
+            lock(reportLock){ path=reportPath; conflict=conflictingPaths; }
+            cancellationLog.Record(path,conflict,lastEvent,lastQualityGame,earliest ?? errorKind ?? protocolFailure,confirmed);
+        }
         internal OnlineResult UnconfirmedStop()
         {
             var result=OnlineSession.Result(OnlineOutcome.CleanupUnconfirmed,"cleanup","세션 프로세스 종료를 확인하지 못했습니다.");
@@ -52,6 +59,7 @@ namespace KofXiOnline
 #endif
             runs = Path.Combine(directory, "runs");
             this.role = role;
+            cancellationLog=new LocalDiagnostics.Cancellation(runs,role);
             this.events = events;
             this.localOptions = localOptions==null ? null : (int[])localOptions.Clone();
         }
@@ -155,6 +163,7 @@ namespace KofXiOnline
                 default:
                     return;
             }
+            if(update.Kind!=OnlineEventKind.Error)lastEvent=update.Kind.ToString();
             if (events != null) events.Report(update);
         }
 
@@ -329,6 +338,7 @@ namespace KofXiOnline
             if(result.Outcome!=OnlineOutcome.Completed)result.FirstIssue=first;
             result.ExitCode = exitCode;
             result.ReportPath = report == null ? null : path;
+            if(result.Outcome==OnlineOutcome.Cancelled && report==null)NoteCancellation(true);
             return result;
         }
 
